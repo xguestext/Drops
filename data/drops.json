@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-11-30T14:48:32Z",
+ "updated_at": "2026-11-30T15:05:24Z",
  "ok": true,
  "source": "twitch-gql",
- "source_updated": "2026-11-30T14:48:32Z",
+ "source_updated": "2026-11-30T15:05:24Z",
  "counts": {
   "total": 15,
   "upcoming": 0,
@@ -15,73 +15,14 @@
   "badges_de_canal": 0,
   "so_sub": 3,
   "sem_permissao_info": 0,
-  "fora_da_lista": 19,
+  "fora_da_lista": 20,
   "categorias_olhadas": 137,
-  "categorias_com_drop": 71,
-  "canais_perguntados": 236,
+  "categorias_com_drop": 70,
+  "canais_perguntados": 218,
   "vistas_agora": 15,
   "lembradas": 0
  },
  "campaigns": [
-  {
-   "id": "8d69de9a-d8fd-4bd5-a274-fc7c094a3ccd",
-   "name": "Arkheron",
-   "status": "ACTIVE",
-   "start_at": "2026-11-27T12:30:00Z",
-   "end_at": "2026-11-30T14:59:59.999Z",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/default.png",
-   "details_url": "https://arkheron.com",
-   "game": "Arkheron",
-   "game_slug": "arkheron",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/1295872446_IGDB-120x160.jpg",
-   "availability": "open",
-   "channels": [],
-   "canais_permitidos": 0,
-   "required_minutes": 30,
-   "requer_sub": false,
-   "subs_necessarios": 0,
-   "resgate": "assistir 30 min",
-   "reward_type": "game",
-   "tipo_premio": "game",
-   "rewards": [
-    {
-     "name": "Shore Wanderer Mask Icon",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c94e0469-1daa-4936-87a3-2ca2e608eca9.png",
-     "minutes": 30,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "A Distant Shore Banner",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/549d0fc2-2bfa-4d3e-b5c5-87f63e33b433.png",
-     "minutes": 60,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Dissident Skin",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/96a99293-413b-453e-b6fa-c55b79ff2ac7.png",
-     "minutes": 120,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    }
-   ],
-   "dono": "Bonfire Studios",
-   "descricao": "Arkheron Early Access Launch Drops! Look good while climbing the tower!",
-   "src": "twitch-gql",
-   "canais_vistos": [
-    "leyzargamingviews",
-    "nikita_lysyj",
-    "hiki0115",
-    "doubledlizard",
-    "ballars23",
-    "2031_argus"
-   ],
-   "canais_perguntados": 6,
-   "canais_na_categoria": 16,
-   "vista_agora": true,
-   "visto_em": "2026-11-30T14:48:32Z"
-  },
   {
    "id": "fa68d774-d481-417c-9695-7dcaa06c06e7",
    "name": "DRAFT - Get your tickets!",
@@ -150,17 +91,17 @@
    "descricao": "Watch your favorite creators play Draft and claim great rewards",
    "src": "twitch-gql",
    "canais_vistos": [
-    "nerdsofparadiseofficial",
-    "crazy_songyy",
     "paultvshow",
-    "nevrgivup72",
+    "crazy_songyy",
+    "fighting_nagisa",
     "teson_trybears",
-    "vitthepopcorn"
+    "vitthepopcorn",
+    "uhellatrash"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 8,
    "vista_agora": true,
-   "visto_em": "2026-11-30T14:48:32Z"
+   "visto_em": "2026-11-30T15:05:24Z"
   },
   {
    "id": "94263f50-6ae7-45a8-bd72-5f612c5b1243",
@@ -223,17 +164,17 @@
    "descricao": "Important: Connect your Twitch account to your Blue Protocol: Star Resonance game account via the Drops connection page BEFORE claiming your Drops rewards.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "mettyamattya3",
-    "ice_s2__",
     "lumiiniere",
+    "ice_s2__",
+    "chocotinch",
     "xingyezi0424",
     "manlulumiruru",
     "tanakakunnnnnn"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 12,
+   "canais_na_categoria": 10,
    "vista_agora": true,
-   "visto_em": "2026-11-30T14:48:32Z"
+   "visto_em": "2026-11-30T15:05:24Z"
   },
   {
    "id": "4caddcc2-2599-4d82-8559-cc0a1cb600c2",
@@ -299,14 +240,14 @@
     "gcrock6",
     "widdz",
     "dailydropson",
-    "chama_live",
-    "zer0kan_",
-    "lukor3"
+    "lukor3",
+    "dr1ryu0",
+    "paulwalker855"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 94,
+   "canais_na_categoria": 97,
    "vista_agora": true,
-   "visto_em": "2026-11-30T14:48:32Z"
+   "visto_em": "2026-11-30T15:05:24Z"
   },
   {
    "id": "4a77ccb5-95e6-4bc6-8567-de0eb09b0214",
@@ -365,14 +306,14 @@
     "forcedropstv",
     "valkyriemadness",
     "liittlefps",
-    "h4t1m12",
-    "yuuki_e4",
-    "ttv_joy_boy"
+    "tklwentc",
+    "karma199101",
+    "ong90"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 92,
+   "canais_na_categoria": 94,
    "vista_agora": true,
-   "visto_em": "2026-11-30T14:48:32Z"
+   "visto_em": "2026-11-30T15:05:24Z"
   },
   {
    "id": "cb35d877-6cdc-469b-a540-a110082c829b",
@@ -451,15 +392,74 @@
    "canais_vistos": [
     "eutaylorindo",
     "zvg_",
-    "angel__twi",
+    "allan_xvb",
+    "ssj_legendary",
     "weapons89",
-    "mooauanmilk",
     "1234nici"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 8,
+   "canais_na_categoria": 6,
    "vista_agora": true,
-   "visto_em": "2026-11-30T14:48:32Z"
+   "visto_em": "2026-11-30T15:05:24Z"
+  },
+  {
+   "id": "09c71d15-32cf-4c06-bc86-340dbe094216",
+   "name": "Arkheron Early Access",
+   "status": "ACTIVE",
+   "start_at": "2026-11-30T15:00:00Z",
+   "end_at": "2026-12-07T14:59:59.999Z",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/default.png",
+   "details_url": "https://arkheron.com",
+   "game": "Arkheron",
+   "game_slug": "arkheron",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/1295872446_IGDB-120x160.jpg",
+   "availability": "open",
+   "channels": [],
+   "canais_permitidos": 0,
+   "required_minutes": 30,
+   "requer_sub": false,
+   "subs_necessarios": 0,
+   "resgate": "assistir 30 min",
+   "reward_type": "game",
+   "tipo_premio": "game",
+   "rewards": [
+    {
+     "name": "Shore Wanderer Mask Icon",
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c94e0469-1daa-4936-87a3-2ca2e608eca9.png",
+     "minutes": 30,
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
+    },
+    {
+     "name": "A Distant Shore Banner",
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/549d0fc2-2bfa-4d3e-b5c5-87f63e33b433.png",
+     "minutes": 60,
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
+    },
+    {
+     "name": "Dissident Skin",
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/96a99293-413b-453e-b6fa-c55b79ff2ac7.png",
+     "minutes": 120,
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
+    }
+   ],
+   "dono": "Bonfire Studios",
+   "descricao": "Arkheron Early Access Launch Drops! Look good while climbing the tower!",
+   "src": "twitch-gql",
+   "canais_vistos": [
+    "leyzargamingviews",
+    "nikita_lysyj",
+    "hiki0115",
+    "ballars23",
+    "2031_argus",
+    "chakoknda"
+   ],
+   "canais_perguntados": 6,
+   "canais_na_categoria": 13,
+   "vista_agora": true,
+   "visto_em": "2026-11-30T15:05:24Z"
   },
   {
    "id": "101c5286-f541-4183-bfa7-dd8eea691ed9",
@@ -519,13 +519,13 @@
     "moonglitta",
     "malevile",
     "nakatomino_katamari0325",
-    "unebabu",
-    "tiocareca74"
+    "tiocareca74",
+    "amsejem"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 22,
+   "canais_na_categoria": 23,
    "vista_agora": true,
-   "visto_em": "2026-11-30T14:48:32Z"
+   "visto_em": "2026-11-30T15:05:24Z"
   },
   {
    "id": "21cf91ef-20d7-11f0-ac3d-0a58a9feac02",
@@ -588,17 +588,17 @@
    "descricao": "The V3.8 Wuthering Waves Twitch Drops event has commenced!  By streaming Wuthering Waves, you enable your viewers to claim multiple rewards, including the Astrite!  Hasten to broadcast Wuthering Waves",
    "src": "twitch-gql",
    "canais_vistos": [
-    "dwargone",
     "libardonii",
+    "dwargone",
     "slyraf",
     "frelonfatal",
-    "astraul",
-    "jnxb07"
+    "jnxb07",
+    "saltyrice64"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 85,
+   "canais_na_categoria": 86,
    "vista_agora": true,
-   "visto_em": "2026-11-30T14:48:32Z"
+   "visto_em": "2026-11-30T15:05:24Z"
   },
   {
    "id": "73a2d6a2-115f-4a0b-9a6a-979557dcc89e",
@@ -643,14 +643,14 @@
     "dakieksde",
     "leafy_tissuepaper",
     "nytmare_95",
-    "woooonderland",
-    "teremokkk05",
+    "kextoos",
+    "dosei_18",
     "dezpai"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 31,
    "vista_agora": true,
-   "visto_em": "2026-11-30T14:48:32Z"
+   "visto_em": "2026-11-30T15:05:24Z"
   },
   {
    "id": "03b4ee27-3aac-4d60-98f2-fb7225337744",
@@ -685,17 +685,17 @@
    "descricao": "Earning this reward is simple. You only need to link your IOI Account to your Twitch account and then watch a cumulative 1 hour of HITMAN World of Assassination on Twitch during the drop campaign dura",
    "src": "twitch-gql",
    "canais_vistos": [
+    "xboxon",
     "ariesfaries",
     "sephiroth333",
-    "theharryn",
+    "maoochi",
     "random_gtv",
-    "tomkannaduki",
     "scz_one"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 19,
+   "canais_na_categoria": 17,
    "vista_agora": true,
-   "visto_em": "2026-11-30T14:48:32Z"
+   "visto_em": "2026-11-30T15:05:24Z"
   },
   {
    "id": "1f04121b-9c6b-4ae8-bdd5-9833c96a64ae",
@@ -733,13 +733,12 @@
     "sick_nerd",
     "b0aty",
     "dino_xx",
-    "hexafe",
-    "wildbill86420"
+    "hipslippy"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 98,
    "vista_agora": true,
-   "visto_em": "2026-11-30T14:48:32Z"
+   "visto_em": "2026-11-30T15:05:24Z"
   },
   {
    "id": "a8ce1281-5c82-4fbe-9a18-3e7d02e1e7b6",
@@ -774,12 +773,13 @@
    "descricao": "This badge was awarded to people who viewed any eligible channel in the Old School RuneScape category for one hour.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "cbpmtv"
+    "angler_fish_fillet",
+    "unemployedchicken"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 98,
    "vista_agora": true,
-   "visto_em": "2026-11-30T14:48:32Z"
+   "visto_em": "2026-11-30T15:05:24Z"
   },
   {
    "id": "b7669f9e-c69c-4a9b-a3b2-36266c1bdfc0",
@@ -866,14 +866,14 @@
     "ohnepixel",
     "cohhcarnage",
     "ironmouse",
-    "vipjapan0619",
-    "stengert",
-    "derhardi"
+    "bings",
+    "volkanesmer",
+    "bonita"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 97,
+   "canais_na_categoria": 96,
    "vista_agora": true,
-   "visto_em": "2026-11-30T14:48:32Z"
+   "visto_em": "2026-11-30T15:05:24Z"
   },
   {
    "id": "5acbe8a4-35f3-45c8-afaa-3f0483fd17bb",
@@ -911,14 +911,14 @@
     "zg__",
     "absoluteforcetv",
     "transforms",
-    "julyfps_",
-    "chaoticblazevt",
-    "rasownsyou"
+    "ochuckyneto",
+    "rasownsyou",
+    "pandaflk"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 26,
+   "canais_na_categoria": 25,
    "vista_agora": true,
-   "visto_em": "2026-11-30T14:48:32Z"
+   "visto_em": "2026-11-30T15:05:24Z"
   },
   {
    "id": "a1fbeb48-f98d-49d4-845c-9591328aae55",
@@ -954,8 +954,8 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "badgegets",
-    "notthisonewhoy",
     "irranium",
+    "notthisonewhoy",
     "garou_chaolan",
     "kleekario",
     "badgezvous"
@@ -963,7 +963,7 @@
    "canais_perguntados": 6,
    "canais_na_categoria": 14,
    "vista_agora": true,
-   "visto_em": "2026-11-30T14:48:32Z"
+   "visto_em": "2026-11-30T15:05:24Z"
   }
  ],
  "badges": [
@@ -992,6 +992,6 @@
   }
  ],
  "error": null,
- "warn": "Tropecos na varredura: canal arrowcs: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]; canal zonixxcs: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]; canal redcs: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]; canal rinaki_ch: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]",
+ "warn": "Tropecos na varredura: canal arrowcs: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]; canal zonixxcs: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]; canal redcs: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]; canal forz9r: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]",
  "raw_hint": null
 }
