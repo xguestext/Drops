@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-01T07:07:25Z",
+ "updated_at": "2026-12-01T07:24:14Z",
  "ok": true,
  "source": "twitch-gql",
- "source_updated": "2026-12-01T07:07:25Z",
+ "source_updated": "2026-12-01T07:24:14Z",
  "counts": {
   "total": 16,
   "upcoming": 0,
@@ -17,9 +17,9 @@
   "sem_permissao_info": 0,
   "fora_da_lista": 19,
   "categorias_olhadas": 144,
-  "categorias_com_drop": 73,
-  "canais_perguntados": 226,
-  "vistas_agora": 15,
+  "categorias_com_drop": 66,
+  "canais_perguntados": 216,
+  "vistas_agora": 16,
   "lembradas": 0
  },
  "campaigns": [
@@ -84,13 +84,12 @@
    "descricao": "Important: Connect your Twitch account to your Blue Protocol: Star Resonance game account via the Drops connection page BEFORE claiming your Drops rewards.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "lilbeefy",
     "fukumomopan"
    ],
-   "canais_perguntados": 2,
-   "canais_na_categoria": 2,
+   "canais_perguntados": 1,
+   "canais_na_categoria": 1,
    "vista_agora": true,
-   "visto_em": "2026-12-01T07:07:25Z"
+   "visto_em": "2026-12-01T07:24:14Z"
   },
   {
    "id": "4caddcc2-2599-4d82-8559-cc0a1cb600c2",
@@ -155,15 +154,15 @@
    "canais_vistos": [
     "vfoxygirlvyt",
     "merkrx",
-    "krael1c",
-    "deydey9600",
+    "onlydropson",
     "woodst2134",
-    "ar1000brds"
+    "sharkmaines",
+    "mr_1_kennedy"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 93,
+   "canais_na_categoria": 91,
    "vista_agora": true,
-   "visto_em": "2026-12-01T07:07:25Z"
+   "visto_em": "2026-12-01T07:24:14Z"
   },
   {
    "id": "4a77ccb5-95e6-4bc6-8567-de0eb09b0214",
@@ -222,82 +221,82 @@
     "paultz1107",
     "dropbadges",
     "liittlefps",
-    "nilyaruraito1",
-    "dojomojo187",
-    "mominchat"
+    "mominchat",
+    "cayennepepp3r_",
+    "diejarck"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 96,
+   "canais_na_categoria": 90,
    "vista_agora": true,
-   "visto_em": "2026-12-01T07:07:25Z"
+   "visto_em": "2026-12-01T07:24:14Z"
   },
   {
-   "availability": "open",
-   "canais_na_categoria": 1,
-   "canais_perguntados": 1,
-   "canais_permitidos": 0,
-   "canais_vistos": [
-    "o0oronio0o"
-   ],
-   "channels": [],
-   "descricao": "Welcome to the first-ever Riichi City Twitch Drops! 🎉 \n\nDuration: Dec 1, 2026 10:00 AM - Dec 7, 2026, 09:59 AM (UTC+9) \n\nHow to participate: Simply tune in and watch participating Riichi City live str",
-   "details_url": "https://mahjong-jp.com/ugc/twitch?act=511001",
-   "dono": "Formirai Co., Ltd.",
-   "end_at": "2026-12-07T00:59:59.999Z",
-   "game": "Riichi City",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/84504405_IGDB-120x160.jpg",
-   "game_slug": "riichi-city",
    "id": "fe515525-de11-4ac9-9604-7fd7aadd6a17",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/aecee0c6-4dd5-4985-91f2-07ff2d5a4d90.png",
    "name": "RiichiCity Drops 26 Dec.",
-   "requer_sub": false,
+   "status": "ACTIVE",
+   "start_at": "2026-12-01T01:00:00Z",
+   "end_at": "2026-12-07T00:59:59.999Z",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/aecee0c6-4dd5-4985-91f2-07ff2d5a4d90.png",
+   "details_url": "https://mahjong-jp.com/ugc/twitch?act=511001",
+   "game": "Riichi City",
+   "game_slug": "riichi-city",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/84504405_IGDB-120x160.jpg",
+   "availability": "open",
+   "channels": [],
+   "canais_permitidos": 0,
    "required_minutes": 15,
+   "requer_sub": false,
+   "subs_necessarios": 0,
    "resgate": "assistir 15 min",
    "reward_type": "game",
+   "tipo_premio": "game",
    "rewards": [
     {
+     "name": "Coins×5,000",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/248e6fde-b45d-4960-8a08-94484b8aef82.png",
      "minutes": 15,
-     "name": "Coins×5,000",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "Epic Gift Mystery Box",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0e0791de-db2e-4d28-8d28-fd0da2ea57c4.png",
      "minutes": 20,
-     "name": "Epic Gift Mystery Box",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "Coins×10,000",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a1386823-844f-407e-81d3-2fec451b6118.png",
      "minutes": 30,
-     "name": "Coins×10,000",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "Gift Box - Awakening",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b2afa375-e716-4022-9b7b-c03a649f756e.png",
      "minutes": 45,
-     "name": "Gift Box - Awakening",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "Tile Mystery Box",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e753a734-c331-4569-aacd-4c02812fd949.png",
      "minutes": 60,
-     "name": "Tile Mystery Box",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     }
    ],
+   "dono": "Formirai Co., Ltd.",
+   "descricao": "Welcome to the first-ever Riichi City Twitch Drops! 🎉 \n\nDuration: Dec 1, 2026 10:00 AM - Dec 7, 2026, 09:59 AM (UTC+9) \n\nHow to participate: Simply tune in and watch participating Riichi City live str",
    "src": "twitch-gql",
-   "start_at": "2026-12-01T01:00:00Z",
-   "status": "ACTIVE",
-   "subs_necessarios": 0,
-   "tipo_premio": "game",
-   "vista_agora": false,
-   "visto_em": "2026-12-01T05:59:59Z"
+   "canais_vistos": [
+    "riichicity2022"
+   ],
+   "canais_perguntados": 1,
+   "canais_na_categoria": 1,
+   "vista_agora": true,
+   "visto_em": "2026-12-01T07:24:14Z"
   },
   {
    "id": "cb35d877-6cdc-469b-a540-a110082c829b",
@@ -377,13 +376,13 @@
     "eutaylorindo",
     "vergilcount",
     "zvg_",
-    "lvadini1",
-    "ssj_legendary"
+    "ssj_legendary",
+    "estelercrokc"
    ],
    "canais_perguntados": 5,
    "canais_na_categoria": 5,
    "vista_agora": true,
-   "visto_em": "2026-12-01T07:07:25Z"
+   "visto_em": "2026-12-01T07:24:14Z"
   },
   {
    "id": "09c71d15-32cf-4c06-bc86-340dbe094216",
@@ -432,15 +431,17 @@
    "descricao": "Arkheron Early Access Launch Drops! Look good while climbing the tower!",
    "src": "twitch-gql",
    "canais_vistos": [
+    "tooldboytv",
     "pacers5531",
-    "bloxfruit_teli",
-    "haltedsun",
+    "sineater_exe",
+    "gulgazar",
+    "izzyjsmooth",
     "smackdown6969"
    ],
-   "canais_perguntados": 4,
-   "canais_na_categoria": 4,
+   "canais_perguntados": 6,
+   "canais_na_categoria": 9,
    "vista_agora": true,
-   "visto_em": "2026-12-01T07:07:25Z"
+   "visto_em": "2026-12-01T07:24:14Z"
   },
   {
    "id": "101c5286-f541-4183-bfa7-dd8eea691ed9",
@@ -499,14 +500,14 @@
     "cinderraynetv",
     "kanjirusan",
     "neiloch",
-    "suichiharada",
     "wrenmrj",
-    "jerry46360"
+    "jerry46360",
+    "dragonslurpee"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 26,
+   "canais_na_categoria": 29,
    "vista_agora": true,
-   "visto_em": "2026-12-01T07:07:25Z"
+   "visto_em": "2026-12-01T07:24:14Z"
   },
   {
    "id": "21cf91ef-20d7-11f0-ac3d-0a58a9feac02",
@@ -570,16 +571,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "xlice",
-    "yua_stella",
     "libardonii",
-    "verdantsylvia",
+    "narutsuuu",
+    "tuusann",
     "rayhan354",
     "jnxb07"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 39,
+   "canais_na_categoria": 32,
    "vista_agora": true,
-   "visto_em": "2026-12-01T07:07:25Z"
+   "visto_em": "2026-12-01T07:24:14Z"
   },
   {
    "id": "73a2d6a2-115f-4a0b-9a6a-979557dcc89e",
@@ -624,14 +625,14 @@
     "malevile",
     "silksong3",
     "missmoonlight00",
+    "chitgameplay",
     "duewm",
-    "swiftezy",
-    "shinkuoni__"
+    "swiftezy"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 23,
    "vista_agora": true,
-   "visto_em": "2026-12-01T07:07:25Z"
+   "visto_em": "2026-12-01T07:24:14Z"
   },
   {
    "id": "03b4ee27-3aac-4d60-98f2-fb7225337744",
@@ -669,14 +670,14 @@
     "nomakk",
     "xxxdesperadoxxx",
     "theharryn",
-    "zyberian9",
-    "xrohski",
+    "centerstrain01",
+    "ponpokopinoponpokona",
     "subject11"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 11,
    "vista_agora": true,
-   "visto_em": "2026-12-01T07:07:25Z"
+   "visto_em": "2026-12-01T07:24:14Z"
   },
   {
    "id": "be0dd572-c2ba-4c48-95d6-f45bceb98cea",
@@ -711,12 +712,13 @@
    "descricao": "Stream Last Pirates: Die Together with Drops on and your viewers earn the Viewer skin, a purple suit covered in chat bubbles, pixel hearts and GG icons. It's Twitch-only and can't be bought in the gam",
    "src": "twitch-gql",
    "canais_vistos": [
-    "jav0rs"
+    "jav0rs",
+    "goldenfreddyia_yt"
    ],
-   "canais_perguntados": 1,
-   "canais_na_categoria": 1,
+   "canais_perguntados": 2,
+   "canais_na_categoria": 2,
    "vista_agora": true,
-   "visto_em": "2026-12-01T07:07:25Z"
+   "visto_em": "2026-12-01T07:24:14Z"
   },
   {
    "id": "f80a972e-96af-4116-bd6b-90a61b1026db",
@@ -756,7 +758,7 @@
    "canais_perguntados": 1,
    "canais_na_categoria": 1,
    "vista_agora": true,
-   "visto_em": "2026-12-01T07:07:25Z"
+   "visto_em": "2026-12-01T07:24:14Z"
   },
   {
    "id": "b7669f9e-c69c-4a9b-a3b2-36266c1bdfc0",
@@ -843,14 +845,14 @@
     "supertf",
     "thegrefg",
     "tonton",
-    "whisqey",
-    "birdyovo",
-    "bambib00"
+    "emstrogen",
+    "vanslda1ske",
+    "laceduplauren"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 88,
+   "canais_na_categoria": 89,
    "vista_agora": true,
-   "visto_em": "2026-12-01T07:07:25Z"
+   "visto_em": "2026-12-01T07:24:14Z"
   },
   {
    "id": "5acbe8a4-35f3-45c8-afaa-3f0483fd17bb",
@@ -887,15 +889,15 @@
    "canais_vistos": [
     "transforms",
     "absoluteforcetv",
-    "bravixgaming",
-    "julyfps_",
+    "badging247",
     "ttvgrinchy0",
+    "badgely",
     "10_dani1"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 18,
+   "canais_na_categoria": 21,
    "vista_agora": true,
-   "visto_em": "2026-12-01T07:07:25Z"
+   "visto_em": "2026-12-01T07:24:14Z"
   },
   {
    "id": "a1fbeb48-f98d-49d4-845c-9591328aae55",
@@ -933,14 +935,14 @@
     "jcbackfire",
     "badgegets",
     "badgestatus",
-    "madkatter97",
     "deezbp",
+    "kakmken",
     "nex_es0215"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 17,
    "vista_agora": true,
-   "visto_em": "2026-12-01T07:07:25Z"
+   "visto_em": "2026-12-01T07:24:14Z"
   },
   {
    "id": "2408bac4-b783-41b3-bf73-51667089e31b",
@@ -977,15 +979,15 @@
    "canais_vistos": [
     "streamdatabase",
     "purpp",
-    "deviate",
-    "badgesf2p",
-    "masternevi",
-    "pureevil263"
+    "alkan",
+    "theoriginalzelcode",
+    "badgecatch",
+    "stabbypandagames"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 97,
+   "canais_na_categoria": 95,
    "vista_agora": true,
-   "visto_em": "2026-12-01T07:07:25Z"
+   "visto_em": "2026-12-01T07:24:14Z"
   }
  ],
  "badges": [
