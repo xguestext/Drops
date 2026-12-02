@@ -1,25 +1,25 @@
 {
- "updated_at": "2026-12-02T10:52:58Z",
+ "updated_at": "2026-12-02T11:09:49Z",
  "ok": true,
  "source": "twitch-gql",
- "source_updated": "2026-12-02T10:52:58Z",
+ "source_updated": "2026-12-02T11:09:49Z",
  "counts": {
-  "total": 10,
+  "total": 12,
   "upcoming": 0,
-  "active": 10,
-  "game_drops": 9,
-  "platform": 1,
-  "badges": 5,
+  "active": 12,
+  "game_drops": 10,
+  "platform": 2,
+  "badges": 4,
   "fechadas_descartadas": 0,
   "so_canais_escolhidos": 0,
   "badges_de_canal": 0,
   "so_sub": 1,
   "sem_permissao_info": 0,
-  "fora_da_lista": 29,
-  "categorias_olhadas": 151,
-  "categorias_com_drop": 79,
-  "canais_perguntados": 249,
-  "vistas_agora": 10,
+  "fora_da_lista": 30,
+  "categorias_olhadas": 148,
+  "categorias_com_drop": 80,
+  "canais_perguntados": 266,
+  "vistas_agora": 12,
   "lembradas": 0
  },
  "campaigns": [
@@ -94,7 +94,7 @@
    "canais_perguntados": 6,
    "canais_na_categoria": 8,
    "vista_agora": true,
-   "visto_em": "2026-12-02T10:52:58Z"
+   "visto_em": "2026-12-02T11:09:49Z"
   },
   {
    "id": "4caddcc2-2599-4d82-8559-cc0a1cb600c2",
@@ -159,15 +159,15 @@
    "canais_vistos": [
     "plumconch836",
     "dailydropson",
-    "thepoundofflesh",
-    "dr3_1337",
-    "senseimmo",
-    "ze_watermelon"
+    "vfoxygirlvyt",
+    "shadowraven1807",
+    "boldbetrayer",
+    "abu23bcr"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 89,
+   "canais_na_categoria": 93,
    "vista_agora": true,
-   "visto_em": "2026-12-02T10:52:58Z"
+   "visto_em": "2026-12-02T11:09:49Z"
   },
   {
    "id": "4a77ccb5-95e6-4bc6-8567-de0eb09b0214",
@@ -224,16 +224,61 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "liittlefps",
-    "thebling026",
     "marimaumau",
-    "diejarck",
+    "thebling026",
+    "intelnick",
     "carcassplays",
-    "riverlivetv"
+    "ira_gaming_official"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 83,
+   "canais_na_categoria": 86,
    "vista_agora": true,
-   "visto_em": "2026-12-02T10:52:58Z"
+   "visto_em": "2026-12-02T11:09:49Z"
+  },
+  {
+   "id": "796cabac-16a9-4d35-8efa-42394b7fe926",
+   "name": "RLR Launch Drops",
+   "status": "ACTIVE",
+   "start_at": "2026-12-02T11:00:00Z",
+   "end_at": "2026-12-09T10:59:59.999Z",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/f337f20a-0587-4ad6-a639-3413edc8ee5a.png",
+   "details_url": "https://drops-register.ubi.com/#/en-US",
+   "game": "Rayman Legends Retold",
+   "game_slug": "rayman-legends-retold",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/436018782_IGDB-120x160.jpg",
+   "availability": "open",
+   "channels": [],
+   "canais_permitidos": 0,
+   "required_minutes": 60,
+   "requer_sub": false,
+   "subs_necessarios": 0,
+   "resgate": "assistir 1h",
+   "reward_type": "game",
+   "tipo_premio": "game",
+   "rewards": [
+    {
+     "name": "Kung Foot Collector Ball",
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b125ea83-d0cb-4307-a156-27dcce18f3db.png",
+     "minutes": 60,
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
+    }
+   ],
+   "dono": "Ubisoft",
+   "descricao": "Rayman Legends Retold Launch is here! To celebrate, tune in to get an exclusive item: Kung Foot Collector Ball — 1 hour of watch time",
+   "src": "twitch-gql",
+   "canais_vistos": [
+    "areslps",
+    "karni",
+    "crappa",
+    "koroxdsensei",
+    "richtschwerter",
+    "cookiestmonsterr"
+   ],
+   "canais_perguntados": 6,
+   "canais_na_categoria": 20,
+   "vista_agora": true,
+   "visto_em": "2026-12-02T11:09:49Z"
   },
   {
    "id": "101c5286-f541-4183-bfa7-dd8eea691ed9",
@@ -292,14 +337,14 @@
     "xalisa",
     "icetrixxxx",
     "itzthegreek",
-    "losermarci",
     "gunsmokegamimg",
-    "boiledwhite"
+    "boiledwhite",
+    "hahahaaa"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 23,
    "vista_agora": true,
-   "visto_em": "2026-12-02T10:52:58Z"
+   "visto_em": "2026-12-02T11:09:49Z"
   },
   {
    "id": "21cf91ef-20d7-11f0-ac3d-0a58a9feac02",
@@ -362,17 +407,17 @@
    "descricao": "The V3.8 Wuthering Waves Twitch Drops event has commenced!  By streaming Wuthering Waves, you enable your viewers to claim multiple rewards, including the Astrite!  Hasten to broadcast Wuthering Waves",
    "src": "twitch-gql",
    "canais_vistos": [
-    "narutsuuu",
     "daistea",
+    "narutsuuu",
     "thepeper21",
     "notrisu",
     "rahaf_270",
-    "tohkanotfound"
+    "kittyletta_"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 37,
+   "canais_na_categoria": 41,
    "vista_agora": true,
-   "visto_em": "2026-12-02T10:52:58Z"
+   "visto_em": "2026-12-02T11:09:49Z"
   },
   {
    "id": "73a2d6a2-115f-4a0b-9a6a-979557dcc89e",
@@ -417,14 +462,14 @@
     "maxim",
     "cosybean_",
     "chaos1699",
-    "winxp505",
+    "decimoff",
     "tearfult",
-    "alexey_dobry"
+    "lacitronade"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 93,
+   "canais_na_categoria": 87,
    "vista_agora": true,
-   "visto_em": "2026-12-02T10:52:58Z"
+   "visto_em": "2026-12-02T11:09:49Z"
   },
   {
    "id": "03b4ee27-3aac-4d60-98f2-fb7225337744",
@@ -462,14 +507,14 @@
     "sofiko_sculpts",
     "genp",
     "theharryn",
-    "methosrose",
     "freedomdoesthings",
-    "taco_223_"
+    "taco_223_",
+    "mrhugster"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 8,
+   "canais_na_categoria": 9,
    "vista_agora": true,
-   "visto_em": "2026-12-02T10:52:58Z"
+   "visto_em": "2026-12-02T11:09:49Z"
   },
   {
    "id": "dd930dcd-2a02-4d19-aef9-b94a4c297dd4",
@@ -504,17 +549,17 @@
    "descricao": "Earn the Jagged Impaler 2H polearm by watching Diablo IV content for 2 Hours!",
    "src": "twitch-gql",
    "canais_vistos": [
+    "wudijo",
     "rob2628",
     "mekuna",
-    "chrix1848",
-    "chiyuuuuusama",
-    "shreksgaming1971",
-    "solnechniyre6enok"
+    "riskybuiz",
+    "neverstepdown",
+    "staystaytv"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 99,
    "vista_agora": true,
-   "visto_em": "2026-12-02T10:52:58Z"
+   "visto_em": "2026-12-02T11:09:49Z"
   },
   {
    "id": "81832932-b560-4727-9fb3-5526f44c3815",
@@ -571,14 +616,15 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "tsrzone",
-    "elodiieplays",
     "tfortu",
-    "banditrsix"
+    "elodiieplays",
+    "banditrsix",
+    "nukemptz"
    ],
-   "canais_perguntados": 4,
-   "canais_na_categoria": 4,
+   "canais_perguntados": 5,
+   "canais_na_categoria": 5,
    "vista_agora": true,
-   "visto_em": "2026-12-02T10:52:58Z"
+   "visto_em": "2026-12-02T11:09:49Z"
   },
   {
    "id": "a1fbeb48-f98d-49d4-845c-9591328aae55",
@@ -616,26 +662,62 @@
     "badgegets",
     "badgeintel",
     "vtuber_noachi",
-    "kleekario",
     "rosepurrnima",
+    "kleekario",
     "badgezvous"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 14,
+   "canais_na_categoria": 15,
    "vista_agora": true,
-   "visto_em": "2026-12-02T10:52:58Z"
+   "visto_em": "2026-12-02T11:09:49Z"
+  },
+  {
+   "id": "0dabe2d0-0e5b-4767-b744-e189ac6c2e12",
+   "name": "Return to RuneScape",
+   "status": "ACTIVE",
+   "start_at": "2026-12-02T11:00:00Z",
+   "end_at": "2026-12-17T23:59:59.999Z",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/cccbea18-0b8f-4064-95d1-99421462138c.png",
+   "details_url": "https://www.twitch.tv/drops/campaigns",
+   "game": "RuneScape",
+   "game_slug": "runescape",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/2083_IGDB-120x160.jpg",
+   "availability": "open",
+   "channels": [],
+   "canais_permitidos": 0,
+   "required_minutes": 60,
+   "requer_sub": false,
+   "subs_necessarios": 0,
+   "resgate": "assistir 1h",
+   "reward_type": "platform",
+   "tipo_premio": "badge",
+   "rewards": [
+    {
+     "name": "RuneScape Quest Icon",
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/21344cf8-3a12-4cf8-bbb0-f24246a44c8e.png",
+     "minutes": 60,
+     "type": "BADGE",
+     "subs": 0
+    }
+   ],
+   "dono": "Twitch Gaming",
+   "descricao": "There's never been a better time to return to RuneScape! Rediscover Gielinor with a Remastered Journey, a new Adventure Guide and a whole world of adventures waiting for you.",
+   "src": "twitch-gql",
+   "canais_vistos": [
+    "streamdatabase",
+    "texasich",
+    "wannesrs",
+    "ilikeitdrygaming",
+    "justsheroz",
+    "theblaqarts"
+   ],
+   "canais_perguntados": 6,
+   "canais_na_categoria": 23,
+   "vista_agora": true,
+   "visto_em": "2026-12-02T11:09:49Z"
   }
  ],
  "badges": [
-  {
-   "title": "Runescape",
-   "start_at": "2026-12-02T11:00:00Z",
-   "end_at": "2026-12-17T23:59:00Z",
-   "note": null,
-   "images": [
-    "https://static-cdn.jtvnw.net/badges/v1/bf75cdff-7b3a-4ba6-a1d5-e00563b9877e/3"
-   ]
-  },
   {
    "title": "ACE COMBAT 8: WINGS OF THEVE.",
    "start_at": "2026-12-03T08:00:00Z",
@@ -670,6 +752,6 @@
   }
  ],
  "error": null,
- "warn": "Tropecos na varredura: canal strogo: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]; canal arrowcs: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]; canal zonixxcs: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]; canal mistafaker: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]",
+ "warn": "Tropecos na varredura: canal strogo: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]; canal arrowcs: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]; canal psp1g: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]; canal licale: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]",
  "raw_hint": null
 }
