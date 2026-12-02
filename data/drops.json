@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-02T03:50:51Z",
+ "updated_at": "2026-12-02T04:07:42Z",
  "ok": true,
  "source": "twitch-gql",
- "source_updated": "2026-12-02T03:50:51Z",
+ "source_updated": "2026-12-02T04:07:42Z",
  "counts": {
   "total": 13,
   "upcoming": 0,
@@ -16,9 +16,9 @@
   "so_sub": 1,
   "sem_permissao_info": 0,
   "fora_da_lista": 28,
-  "categorias_olhadas": 146,
-  "categorias_com_drop": 83,
-  "canais_perguntados": 272,
+  "categorias_olhadas": 147,
+  "categorias_com_drop": 86,
+  "canais_perguntados": 266,
   "vistas_agora": 13,
   "lembradas": 0
  },
@@ -85,12 +85,14 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "excelsiorvindi",
-    "lilbeefy"
+    "lilbeefy",
+    "kita_nanachi",
+    "kanbatch"
    ],
-   "canais_perguntados": 2,
-   "canais_na_categoria": 2,
+   "canais_perguntados": 4,
+   "canais_na_categoria": 4,
    "vista_agora": true,
-   "visto_em": "2026-12-02T03:50:51Z"
+   "visto_em": "2026-12-02T04:07:42Z"
   },
   {
    "id": "4caddcc2-2599-4d82-8559-cc0a1cb600c2",
@@ -154,16 +156,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "little_huge",
-    "mokonoise",
     "dailydropson",
-    "reap3r_mp31",
-    "banshegames",
-    "blueyatagarasu"
+    "mokonoise",
+    "vankyy91njoy91",
+    "scar000115",
+    "zafarbhatti01"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 98,
+   "canais_na_categoria": 100,
    "vista_agora": true,
-   "visto_em": "2026-12-02T03:50:51Z"
+   "visto_em": "2026-12-02T04:07:42Z"
   },
   {
    "id": "4a77ccb5-95e6-4bc6-8567-de0eb09b0214",
@@ -219,17 +221,17 @@
    "descricao": "Once Human S5 Drops event will be live on Nov 19 - Dec 3, 2026.Connect your Once Human character and Twitch account to receive the reward. Watch a participating stream channel to join the activity. Yo",
    "src": "twitch-gql",
    "canais_vistos": [
+    "cyberdesecrator",
     "stormfgx",
     "eimalada",
-    "ridomeyer",
-    "sweet_ripley",
-    "antongtech",
-    "indograce"
+    "o07_spartan",
+    "fake_tw01",
+    "trebol559"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 92,
+   "canais_na_categoria": 91,
    "vista_agora": true,
-   "visto_em": "2026-12-02T03:50:51Z"
+   "visto_em": "2026-12-02T04:07:42Z"
   },
   {
    "id": "101c5286-f541-4183-bfa7-dd8eea691ed9",
@@ -288,14 +290,14 @@
     "dragoncrimm",
     "astravexellara",
     "cinderraynetv",
+    "spectre_1of7",
     "omoluabinimi",
-    "dragonslurpee",
-    "trev661"
+    "dragonslurpee"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 30,
+   "canais_na_categoria": 28,
    "vista_agora": true,
-   "visto_em": "2026-12-02T03:50:51Z"
+   "visto_em": "2026-12-02T04:07:42Z"
   },
   {
    "id": "21cf91ef-20d7-11f0-ac3d-0a58a9feac02",
@@ -361,14 +363,14 @@
     "odinzadayt",
     "rubyruneheart",
     "thepeper21",
-    "redxdeath009",
-    "pphole45",
-    "frenchnomnom"
+    "kaycee_san",
+    "pancho_12323",
+    "hundun11"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 47,
+   "canais_na_categoria": 46,
    "vista_agora": true,
-   "visto_em": "2026-12-02T03:50:51Z"
+   "visto_em": "2026-12-02T04:07:42Z"
   },
   {
    "id": "73a2d6a2-115f-4a0b-9a6a-979557dcc89e",
@@ -410,17 +412,17 @@
    "descricao": "Celebrate the release of Subnautica 2's Tar Trek update.\n\n*The items are provided as a blueprint and can be installed inside your base using the Habitat Builder Tool.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "kitsune_eve",
     "garukubluemoon",
+    "kitsune_eve",
     "anarxix",
-    "thebongbarian",
-    "edumuitoloco",
-    "ryuurhal"
+    "la_coreygttv",
+    "tordius",
+    "capnmorgan1224"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 100,
+   "canais_na_categoria": 93,
    "vista_agora": true,
-   "visto_em": "2026-12-02T03:50:51Z"
+   "visto_em": "2026-12-02T04:07:42Z"
   },
   {
    "id": "03b4ee27-3aac-4d60-98f2-fb7225337744",
@@ -455,8 +457,8 @@
    "descricao": "Earning this reward is simple. You only need to link your IOI Account to your Twitch account and then watch a cumulative 1 hour of HITMAN World of Assassination on Twitch during the drop campaign dura",
    "src": "twitch-gql",
    "canais_vistos": [
-    "theharryn",
     "bulletthekrazygamer",
+    "theharryn",
     "stides40oz866",
     "zenkaitony",
     "ponpokopinoponpokona",
@@ -465,7 +467,7 @@
    "canais_perguntados": 6,
    "canais_na_categoria": 12,
    "vista_agora": true,
-   "visto_em": "2026-12-02T03:50:51Z"
+   "visto_em": "2026-12-02T04:07:42Z"
   },
   {
    "id": "dd930dcd-2a02-4d19-aef9-b94a4c297dd4",
@@ -503,14 +505,14 @@
     "rob2628",
     "datmodz",
     "wudijo",
-    "deezishere2023",
-    "o_sandor",
-    "inf_chicken"
+    "mortarmantv",
+    "chefj89",
+    "deezishere2023"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 100,
    "vista_agora": true,
-   "visto_em": "2026-12-02T03:50:51Z"
+   "visto_em": "2026-12-02T04:07:42Z"
   },
   {
    "id": "f9a1b3f2-57c7-42b4-afa3-675c1354a8f0",
@@ -562,14 +564,14 @@
     "zekehere",
     "mr_rsmash",
     "murkus",
-    "deadfoxmx",
-    "thestarmanx1",
-    "harkthehuman"
+    "butterjiggy",
+    "maxhax4snax",
+    "deadfoxmx"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 32,
+   "canais_na_categoria": 33,
    "vista_agora": true,
-   "visto_em": "2026-12-02T03:50:51Z"
+   "visto_em": "2026-12-02T04:07:42Z"
   },
   {
    "id": "01ea8f5f-9a33-4218-94cb-71169aeecf55",
@@ -633,16 +635,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "fobm4ster",
-    "minaaoyama",
     "jshoea",
-    "akirawl",
-    "shiromiyashirato",
-    "vaderfoottv"
+    "faello1",
+    "shadowvns",
+    "vaderfoottv",
+    "rysurose"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 98,
    "vista_agora": true,
-   "visto_em": "2026-12-02T03:50:51Z"
+   "visto_em": "2026-12-02T04:07:42Z"
   },
   {
    "id": "81832932-b560-4727-9fb3-5526f44c3815",
@@ -701,14 +703,14 @@
     "tsrzone",
     "clarawike",
     "elodiieplays",
+    "mintop1321",
     "juujuuvoodoo",
-    "wizzman95",
-    "mintop1321"
+    "sujandaevil"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 8,
    "vista_agora": true,
-   "visto_em": "2026-12-02T03:50:51Z"
+   "visto_em": "2026-12-02T04:07:42Z"
   },
   {
    "id": "a1fbeb48-f98d-49d4-845c-9591328aae55",
@@ -746,14 +748,14 @@
     "badgegets",
     "badgeintel",
     "mfntruck3r2point0",
-    "deezbp",
+    "avalanvt",
     "kakmken",
     "badgezvous"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 18,
+   "canais_na_categoria": 16,
    "vista_agora": true,
-   "visto_em": "2026-12-02T03:50:51Z"
+   "visto_em": "2026-12-02T04:07:42Z"
   },
   {
    "id": "c5eb8beb-0b9b-4f2f-8cff-1081902a9bb9",
@@ -799,13 +801,13 @@
     "eternityforcetv",
     "badgetracking",
     "juanwick3191",
-    "ryan_reynolds_is_hot_",
-    "reed_realms"
+    "odaikolive",
+    "daybreaksnake"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 61,
+   "canais_na_categoria": 59,
    "vista_agora": true,
-   "visto_em": "2026-12-02T03:50:51Z"
+   "visto_em": "2026-12-02T04:07:42Z"
   }
  ],
  "badges": [
@@ -843,6 +845,6 @@
   }
  ],
  "error": null,
- "warn": "Tropecos na varredura: canal frenchstallion: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]; canal amtawa_tv: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]; canal elliebwalker: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]; canal simooo_tv: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]",
+ "warn": "Tropecos na varredura: canal seasoningttv: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]; canal asmodaitv: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]; canal amortean: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]; canal frenchstallion: [{\"message\": \"service error\", \"path\": [\"channel\", \"viewerDropCampaigns\", 0, \"owner\"]}]",
  "raw_hint": null
 }
