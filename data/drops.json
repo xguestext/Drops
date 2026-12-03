@@ -1,94 +1,28 @@
 {
- "updated_at": "2026-12-03T23:18:33Z",
+ "updated_at": "2026-12-03T23:35:20Z",
  "ok": true,
  "source": "twitch-gql",
- "source_updated": "2026-12-03T23:18:33Z",
+ "source_updated": "2026-12-03T23:35:20Z",
  "counts": {
-  "total": 13,
+  "total": 12,
   "upcoming": 0,
-  "active": 13,
-  "game_drops": 11,
+  "active": 12,
+  "game_drops": 10,
   "platform": 2,
   "badges": 5,
-  "fechadas_descartadas": 93,
+  "fechadas_descartadas": 88,
   "so_canais_escolhidos": 0,
-  "badges_de_canal": 93,
+  "badges_de_canal": 88,
   "so_sub": 2,
   "sem_permissao_info": 0,
-  "fora_da_lista": 49,
+  "fora_da_lista": 51,
   "categorias_olhadas": 148,
-  "categorias_com_drop": 87,
-  "canais_perguntados": 400,
-  "vistas_agora": 13,
+  "categorias_com_drop": 89,
+  "canais_perguntados": 390,
+  "vistas_agora": 12,
   "lembradas": 0
  },
  "campaigns": [
-  {
-   "id": "4a77ccb5-95e6-4bc6-8567-de0eb09b0214",
-   "name": "Once Human S5 Drops",
-   "status": "ACTIVE",
-   "start_at": "2026-11-19T01:00:00Z",
-   "end_at": "2026-12-03T23:29:59.999Z",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/7029a4c4-de3d-49d6-b13c-824ec912ae10.png",
-   "details_url": "https://www.oncehuman.game/twitch/",
-   "game": "Once Human",
-   "game_slug": "once-human",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/1441208453_IGDB-120x160.jpg",
-   "availability": "open",
-   "channels": [],
-   "canais_permitidos": 0,
-   "required_minutes": 60,
-   "requer_sub": false,
-   "subs_necessarios": 0,
-   "resgate": "assistir 1h",
-   "reward_type": "game",
-   "tipo_premio": "game",
-   "rewards": [
-    {
-     "name": "Let's Have Some Music",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b63280ce-dc26-419d-a01f-c14111fab3cd.png",
-     "minutes": 60,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Stinger Bulbfly",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4a8517d0-3b47-4df0-b0cd-6a6af68dbb26.png",
-     "minutes": 120,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Secret Crate:S15（Epic）",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/5674c857-201e-40cb-a79b-861c5242a4e2.png",
-     "minutes": 240,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Wilderness Outlaw Hood",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ccd7b8b2-e2b8-4075-aa78-f2693d9d08ad.png",
-     "minutes": 360,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    }
-   ],
-   "dono": "Starry",
-   "descricao": "Once Human S5 Drops event will be live on Nov 19 - Dec 3, 2026.Connect your Once Human character and Twitch account to receive the reward. Watch a participating stream channel to join the activity. Yo",
-   "src": "twitch-gql",
-   "canais_vistos": [
-    "kitame157",
-    "gilives",
-    "liliann618",
-    "hazardous_bstrd",
-    "ld_starkov_",
-    "vitoco_divertido"
-   ],
-   "canais_perguntados": 6,
-   "canais_na_categoria": 95,
-   "vista_agora": true,
-   "visto_em": "2026-12-03T23:18:33Z"
-  },
   {
    "id": "0b897fcc-ef98-4cc4-b227-77d469bd0521",
    "name": "Winter Drops - Stage 1",
@@ -181,14 +115,14 @@
     "xyko_tv",
     "tyyplays",
     "iiizwerg",
-    "se_rioussam",
-    "theoriginalagentrj",
-    "drblackgames"
+    "schami",
+    "wavytechnique",
+    "verminbe_tv"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 96,
+   "canais_na_categoria": 97,
    "vista_agora": true,
-   "visto_em": "2026-12-03T23:18:33Z"
+   "visto_em": "2026-12-03T23:35:20Z"
   },
   {
    "id": "796cabac-16a9-4d35-8efa-42394b7fe926",
@@ -226,14 +160,14 @@
     "limealicious",
     "dariomocciatwitch",
     "ray",
-    "ly0to",
-    "xanz_667",
-    "calamity2030"
+    "luckyrick_live",
+    "sipofmarmalade",
+    "gabrielorange13"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 100,
    "vista_agora": true,
-   "visto_em": "2026-12-03T23:18:33Z"
+   "visto_em": "2026-12-03T23:35:20Z"
   },
   {
    "id": "101c5286-f541-4183-bfa7-dd8eea691ed9",
@@ -291,15 +225,15 @@
    "canais_vistos": [
     "dragoncrimm",
     "euphoricpandaa",
-    "ani_gaming2000",
-    "yourlivinggod",
-    "starletharley",
-    "darkratbat"
+    "drikaplay",
+    "xxassassingamexx",
+    "hesosavag3ttv",
+    "aztecsoldier559"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 26,
+   "canais_na_categoria": 28,
    "vista_agora": true,
-   "visto_em": "2026-12-03T23:18:33Z"
+   "visto_em": "2026-12-03T23:35:20Z"
   },
   {
    "id": "21cf91ef-20d7-11f0-ac3d-0a58a9feac02",
@@ -364,15 +298,15 @@
    "canais_vistos": [
     "kazu477",
     "tubey",
-    "libardonii",
-    "aballonxd",
-    "cherryblossomshoot",
-    "bigjckaude"
+    "yamikun7",
+    "hayate_tsuki",
+    "allkse",
+    "yanchan2550"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 73,
+   "canais_na_categoria": 68,
    "vista_agora": true,
-   "visto_em": "2026-12-03T23:18:33Z"
+   "visto_em": "2026-12-03T23:35:20Z"
   },
   {
    "id": "73a2d6a2-115f-4a0b-9a6a-979557dcc89e",
@@ -414,17 +348,17 @@
    "descricao": "Celebrate the release of Subnautica 2's Tar Trek update.\n\n*The items are provided as a blueprint and can be installed inside your base using the Habitat Builder Tool.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "itmejp",
-    "jennybeartv",
     "hadrian",
-    "nixihexx",
-    "soulreaper9683",
-    "capcavernes"
+    "coinfurytv",
+    "rawrat22",
+    "sweenji",
+    "rotortherat",
+    "anime_analitik"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 100,
+   "canais_na_categoria": 97,
    "vista_agora": true,
-   "visto_em": "2026-12-03T23:18:33Z"
+   "visto_em": "2026-12-03T23:35:20Z"
   },
   {
    "id": "03b4ee27-3aac-4d60-98f2-fb7225337744",
@@ -462,14 +396,14 @@
     "mungadungalis",
     "tsrzone",
     "theharryn",
-    "ba3y5ive_",
-    "exodia8o",
-    "agentnightfox"
+    "trooper_ent",
+    "captainbartholomew1720",
+    "zenkaitony"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 18,
    "vista_agora": true,
-   "visto_em": "2026-12-03T23:18:33Z"
+   "visto_em": "2026-12-03T23:35:20Z"
   },
   {
    "id": "ca4a8326-ec39-4203-a12d-aeb84b9fa6ff",
@@ -506,15 +440,15 @@
    "canais_vistos": [
     "chillsroom",
     "kokjiko",
-    "terssa4you",
-    "crispy_walrus",
-    "drone2215",
+    "lyala",
+    "janamay",
+    "darthlaheyyy",
     "fortunaviking"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 16,
+   "canais_na_categoria": 17,
    "vista_agora": true,
-   "visto_em": "2026-12-03T23:18:33Z"
+   "visto_em": "2026-12-03T23:35:20Z"
   },
   {
    "id": "dd930dcd-2a02-4d19-aef9-b94a4c297dd4",
@@ -550,16 +484,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "rob2628",
-    "wudijo",
     "datmodz",
-    "liarsonfire",
-    "kristalikkri",
-    "codeth247"
+    "wudijo",
+    "toy_ttv",
+    "ayebeastly",
+    "guilhem360"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 100,
    "vista_agora": true,
-   "visto_em": "2026-12-03T23:18:33Z"
+   "visto_em": "2026-12-03T23:35:20Z"
   },
   {
    "id": "d0fca13c-f7cb-4256-9679-29cfa858411c",
@@ -643,7 +577,7 @@
    "canais_perguntados": 3,
    "canais_na_categoria": 3,
    "vista_agora": true,
-   "visto_em": "2026-12-03T23:18:33Z"
+   "visto_em": "2026-12-03T23:35:20Z"
   },
   {
    "id": "81832932-b560-4727-9fb3-5526f44c3815",
@@ -709,7 +643,7 @@
    "canais_perguntados": 6,
    "canais_na_categoria": 7,
    "vista_agora": true,
-   "visto_em": "2026-12-03T23:18:33Z"
+   "visto_em": "2026-12-03T23:35:20Z"
   },
   {
    "id": "a1fbeb48-f98d-49d4-845c-9591328aae55",
@@ -754,7 +688,7 @@
    "canais_perguntados": 6,
    "canais_na_categoria": 12,
    "vista_agora": true,
-   "visto_em": "2026-12-03T23:18:33Z"
+   "visto_em": "2026-12-03T23:35:20Z"
   },
   {
    "id": "614327a0-43eb-4af0-ae41-4c28bdd9ab81",
@@ -794,12 +728,12 @@
     "mage_old",
     "qjli",
     "r8y1",
-    "badgesunlock"
+    "machogosavage"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 36,
+   "canais_na_categoria": 38,
    "vista_agora": true,
-   "visto_em": "2026-12-03T23:18:33Z"
+   "visto_em": "2026-12-03T23:35:20Z"
   }
  ],
  "badges": [
