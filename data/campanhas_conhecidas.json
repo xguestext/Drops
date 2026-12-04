@@ -1,83 +1,17 @@
 {
  "campanhas": {
-  "0215f3a9-122b-460c-b0f5-a1310cbb61b5": {
-   "availability": "open",
-   "canais_na_categoria": 47,
-   "canais_perguntados": 6,
-   "canais_permitidos": 0,
-   "canais_vistos": [
-    "datmodz",
-    "sinizertv",
-    "wootaru",
-    "karmallama90",
-    "fonsobv",
-    "doukiegaming"
-   ],
-   "channels": [],
-   "descricao": "Watch Embers of the Uncrowned live streams during the Steam Playtest and earn in-game rewards! \n\nLink your Twitch account to your Steam account, then watch any Embers of the Uncrowned stream with Drop",
-   "details_url": "https://embersoftheuncrowned.nexon.com/drops/twitch",
-   "dono": "Nexon",
-   "end_at": "2026-12-04T22:59:59.999Z",
-   "game": "Embers of the Uncrowned",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/488001825_IGDB-120x160.jpg",
-   "game_slug": "embers-of-the-uncrowned",
-   "id": "0215f3a9-122b-460c-b0f5-a1310cbb61b5",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/default.png",
-   "name": "EOTU Global Test Day1",
-   "requer_sub": false,
-   "required_minutes": 15,
-   "resgate": "assistir 15 min",
-   "reward_type": "game",
-   "rewards": [
-    {
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/97e1efe9-fa86-4d49-90ee-ade371b59100.png",
-     "minutes": 15,
-     "name": "Twitch Drops Gift 1st",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
-    },
-    {
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e617dccc-552c-4f6a-bbee-8ba11326a190.png",
-     "minutes": 30,
-     "name": "Twitch Drops Gift 2nd",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
-    },
-    {
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9c97a3dc-d494-46e1-bad3-e7ba1f51a01e.png",
-     "minutes": 60,
-     "name": "Twitch Drops Gift 3rd",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
-    },
-    {
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c1ec44c8-7f72-4e23-8b37-9c2cda0c8150.png",
-     "minutes": 120,
-     "name": "Twitch Drops Gift Final",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
-    }
-   ],
-   "src": "twitch-gql",
-   "start_at": "2026-12-04T12:00:00Z",
-   "status": "ACTIVE",
-   "subs_necessarios": 0,
-   "tipo_premio": "game",
-   "vista_agora": true,
-   "visto_em": "2026-12-04T22:43:08Z"
-  },
   "03b4ee27-3aac-4d60-98f2-fb7225337744": {
    "availability": "open",
-   "canais_na_categoria": 22,
+   "canais_na_categoria": 19,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "mungadungalis",
-    "blauball",
     "theharryn",
-    "random_gtv",
-    "yag_kosha",
-    "agentnightfox"
+    "blauball",
+    "zenkaitony",
+    "agentnightfox",
+    "scz_one"
    ],
    "channels": [],
    "descricao": "Earning this reward is simple. You only need to link your IOI Account to your Twitch account and then watch a cumulative 1 hour of HITMAN World of Assassination on Twitch during the drop campaign dura",
@@ -109,20 +43,20 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-04T22:43:08Z"
+   "visto_em": "2026-12-04T23:00:26Z"
   },
   "0b897fcc-ef98-4cc4-b227-77d469bd0521": {
    "availability": "open",
-   "canais_na_categoria": 99,
+   "canais_na_categoria": 97,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "iiizwerg",
     "ai2medkit",
     "jakob0687",
-    "verminbe_tv",
-    "lesap1",
-    "casperlive42"
+    "theproudprince",
+    "shishemgm",
+    "flyingharlequin"
    ],
    "channels": [],
    "descricao": "Watch Gray Zone Warfare’s Breakthrough update live on Twitch and earn exclusive Drops along the way. Experience AI 2.0, authentic combat, an enhanced health system, and more. Watch eligible Gray Zone ",
@@ -210,11 +144,11 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-04T22:43:08Z"
+   "visto_em": "2026-12-04T23:00:26Z"
   },
   "101c5286-f541-4183-bfa7-dd8eea691ed9": {
    "availability": "open",
-   "canais_na_categoria": 22,
+   "canais_na_categoria": 25,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
@@ -223,7 +157,7 @@
     "imthehavok_",
     "ixxbobyxxi",
     "justkomek",
-    "cabgames_br"
+    "aztecsoldier559"
    ],
    "channels": [],
    "descricao": "The First Descendant's Season 4 Episode 2 is now available! Tune in to our Twitch livestreams and earn exclusive Drops while you watch. Don't miss out on all the rewards waiting for you.",
@@ -276,19 +210,19 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-04T22:43:08Z"
+   "visto_em": "2026-12-04T23:00:26Z"
   },
   "21cf91ef-20d7-11f0-ac3d-0a58a9feac02": {
    "availability": "open",
-   "canais_na_categoria": 63,
+   "canais_na_categoria": 61,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
-    "libardonii",
-    "yamikun7",
     "tubey",
-    "sekiei04",
-    "ls_mikep",
+    "yamikun7",
+    "libardonii",
+    "jnxb07",
+    "murasaki_me_",
     "x_tsoa_x"
    ],
    "channels": [],
@@ -349,20 +283,20 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-04T22:43:08Z"
+   "visto_em": "2026-12-04T23:00:26Z"
   },
   "371b719b-9b5f-4ebc-aef0-fd7e813c0110": {
    "availability": "open",
-   "canais_na_categoria": 97,
+   "canais_na_categoria": 95,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "mahluna",
+    "captain_domo",
     "chefstrobel",
-    "yojosherino",
-    "alwipewpew",
-    "pyrofxk",
-    "pandaflk"
+    "wolfustv",
+    "bravesola",
+    "solipsist1"
    ],
    "channels": [],
    "descricao": "This badge was earned by subscribing or gifting a sub to a streamer in the ELDEN RING category.",
@@ -394,19 +328,19 @@
    "subs_necessarios": 1,
    "tipo_premio": "badge",
    "vista_agora": true,
-   "visto_em": "2026-12-04T22:43:08Z"
+   "visto_em": "2026-12-04T23:00:26Z"
   },
   "614327a0-43eb-4af0-ae41-4c28bdd9ab81": {
    "availability": "open",
-   "canais_na_categoria": 15,
+   "canais_na_categoria": 13,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
-    "badgetobadge",
     "baddgesalert",
-    "nikkiluxe",
-    "projectperceval",
-    "elrengryphon",
+    "badgetobadge",
+    "informalmiku_",
+    "sam2davidson1",
+    "plsx_fighting",
     "zackluc2011"
    ],
    "channels": [],
@@ -439,20 +373,20 @@
    "subs_necessarios": 1,
    "tipo_premio": "badge",
    "vista_agora": true,
-   "visto_em": "2026-12-04T22:43:08Z"
+   "visto_em": "2026-12-04T23:00:26Z"
   },
   "73a2d6a2-115f-4a0b-9a6a-979557dcc89e": {
    "availability": "open",
-   "canais_na_categoria": 92,
+   "canais_na_categoria": 96,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "brucegreene",
     "sirlarr",
     "zombakua",
-    "thel0rdofd4rkness",
-    "spacepiratepluto",
-    "1shadowfoxy1"
+    "inactive_mass",
+    "clash_knights",
+    "thefloofypoofy"
    ],
    "channels": [],
    "descricao": "Celebrate the release of Subnautica 2's Tar Trek update.\n\n*The items are provided as a blueprint and can be installed inside your base using the Habitat Builder Tool.",
@@ -491,20 +425,20 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-04T22:43:08Z"
+   "visto_em": "2026-12-04T23:00:26Z"
   },
   "796cabac-16a9-4d35-8efa-42394b7fe926": {
    "availability": "open",
-   "canais_na_categoria": 100,
+   "canais_na_categoria": 93,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
-    "serpent",
+    "protonjon",
     "zerodxtwitch",
-    "doomnothx",
+    "andrewdingle",
     "krekoh",
-    "phil_entertainment_live",
-    "surpremekhy"
+    "stelfic1",
+    "iicatastrofe"
    ],
    "channels": [],
    "descricao": "Rayman Legends Retold Launch is here! To celebrate, tune in to get an exclusive item: Kung Foot Collector Ball — 1 hour of watch time",
@@ -536,18 +470,19 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-04T22:43:08Z"
+   "visto_em": "2026-12-04T23:00:26Z"
   },
   "81832932-b560-4727-9fb3-5526f44c3815": {
    "availability": "open",
-   "canais_na_categoria": 4,
-   "canais_perguntados": 4,
+   "canais_na_categoria": 5,
+   "canais_perguntados": 5,
    "canais_permitidos": 0,
    "canais_vistos": [
     "tsrzone",
     "onlydropson",
     "elodiieplays",
-    "tbl0711"
+    "tbl0711",
+    "msgtmarl"
    ],
    "channels": [],
    "descricao": "December update",
@@ -600,20 +535,20 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-04T22:43:08Z"
+   "visto_em": "2026-12-04T23:00:26Z"
   },
   "a1fbeb48-f98d-49d4-845c-9591328aae55": {
    "availability": "open",
-   "canais_na_categoria": 13,
+   "canais_na_categoria": 12,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "badgegets",
     "badgerewards",
     "mitsuuvt",
+    "weedboysl__",
     "badgezvous",
-    "reubenspiers",
-    "weedboysl__"
+    "reubenspiers"
    ],
    "channels": [],
    "descricao": "Subscribe or Gift a Sub to a Metaphor: ReFantazio streamer to earn the Gallica chat badge!",
@@ -645,19 +580,85 @@
    "subs_necessarios": 1,
    "tipo_premio": "badge",
    "vista_agora": true,
-   "visto_em": "2026-12-04T22:43:08Z"
+   "visto_em": "2026-12-04T23:00:26Z"
+  },
+  "b0d54606-f4d1-4af4-b6c6-bd2486bcebff": {
+   "availability": "open",
+   "canais_na_categoria": 47,
+   "canais_perguntados": 6,
+   "canais_permitidos": 0,
+   "canais_vistos": [
+    "datmodz",
+    "sinizertv",
+    "solidfps",
+    "techables",
+    "karmallama90",
+    "skyslater"
+   ],
+   "channels": [],
+   "descricao": "Watch Embers of the Uncrowned live streams during the Steam Playtest and earn in-game rewards! \n\nLink your Twitch account to your Steam account, then watch any Embers of the Uncrowned stream with Drop",
+   "details_url": "https://embersoftheuncrowned.nexon.com/drops/twitch",
+   "dono": "Nexon",
+   "end_at": "2026-12-05T22:59:59.999Z",
+   "game": "Embers of the Uncrowned",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/488001825_IGDB-120x160.jpg",
+   "game_slug": "embers-of-the-uncrowned",
+   "id": "b0d54606-f4d1-4af4-b6c6-bd2486bcebff",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/default.png",
+   "name": "EOTU Global Test Day2",
+   "requer_sub": false,
+   "required_minutes": 15,
+   "resgate": "assistir 15 min",
+   "reward_type": "game",
+   "rewards": [
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/3ddef7c6-cb98-4865-b82a-309adc274209.png",
+     "minutes": 15,
+     "name": "Twitch Drops Gift 1st",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ac6b5617-c38f-4c8c-b221-7a9df49a3aa1.png",
+     "minutes": 30,
+     "name": "Twitch Drops Gift 2nd",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/40ff3c52-6ede-410e-926a-325e690994e1.png",
+     "minutes": 60,
+     "name": "Twitch Drops Gift 3rd",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4e7ef5cc-739c-4827-b70b-34de4ad3d895.png",
+     "minutes": 120,
+     "name": "Twitch Drops Gift Final",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    }
+   ],
+   "src": "twitch-gql",
+   "start_at": "2026-12-04T23:00:00Z",
+   "status": "ACTIVE",
+   "subs_necessarios": 0,
+   "tipo_premio": "game",
+   "vista_agora": true,
+   "visto_em": "2026-12-04T23:00:26Z"
   },
   "ca4a8326-ec39-4203-a12d-aeb84b9fa6ff": {
    "availability": "open",
-   "canais_na_categoria": 25,
+   "canais_na_categoria": 24,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "chillsroom",
     "semperturtle",
     "kokjiko",
-    "brittneyherself",
     "itswildronald_official",
+    "rob420wars",
     "permabanned_x2"
    ],
    "channels": [],
@@ -690,7 +691,7 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-04T22:43:08Z"
+   "visto_em": "2026-12-04T23:00:26Z"
   },
   "d0fca13c-f7cb-4256-9679-29cfa858411c": {
    "availability": "open",
@@ -772,20 +773,20 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-04T22:43:08Z"
+   "visto_em": "2026-12-04T23:00:26Z"
   },
   "dd930dcd-2a02-4d19-aef9-b94a4c297dd4": {
    "availability": "open",
-   "canais_na_categoria": 99,
+   "canais_na_categoria": 96,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "rob2628",
     "wudijo",
-    "itsshouty",
-    "redgemira",
-    "xalerakzzzz",
-    "wowtnt"
+    "aaronactionrpg",
+    "slickyvee",
+    "tuckclowd",
+    "schnaubii93"
    ],
    "channels": [],
    "descricao": "Earn the Jagged Impaler 2H polearm by watching Diablo IV content for 2 Hours!",
@@ -817,8 +818,8 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-04T22:43:08Z"
+   "visto_em": "2026-12-04T23:00:26Z"
   }
  },
- "updated_at": "2026-12-04T22:43:08Z"
+ "updated_at": "2026-12-04T23:00:26Z"
 }
