@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-06T12:36:25Z",
+ "updated_at": "2026-12-06T12:53:50Z",
  "ok": true,
  "source": "twitch-gql",
- "source_updated": "2026-12-06T12:36:25Z",
+ "source_updated": "2026-12-06T12:53:50Z",
  "counts": {
   "total": 14,
   "upcoming": 0,
@@ -10,15 +10,15 @@
   "game_drops": 12,
   "platform": 2,
   "badges": 1,
-  "fechadas_descartadas": 76,
+  "fechadas_descartadas": 79,
   "so_canais_escolhidos": 1,
-  "badges_de_canal": 75,
+  "badges_de_canal": 78,
   "so_sub": 2,
   "sem_permissao_info": 0,
-  "fora_da_lista": 60,
+  "fora_da_lista": 63,
   "categorias_olhadas": 140,
   "categorias_com_drop": 90,
-  "canais_perguntados": 396,
+  "canais_perguntados": 385,
   "vistas_agora": 14,
   "lembradas": 0
  },
@@ -115,14 +115,14 @@
     "s_y_n_a",
     "sketchy_sally",
     "jarh3ad_tv",
-    "tfg_wayne",
     "sniper7price",
-    "kampfmelonee"
+    "drmalthus",
+    "rabbit_097"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 56,
+   "canais_na_categoria": 54,
    "vista_agora": true,
-   "visto_em": "2026-12-06T12:36:25Z"
+   "visto_em": "2026-12-06T12:53:50Z"
   },
   {
    "id": "c45ae0e6-cd30-4f70-97e0-dec34d820762",
@@ -178,17 +178,17 @@
    "descricao": "Watch Embers of the Uncrowned live streams during the Steam Playtest and earn in-game rewards! \n\nLink your Twitch account to your Steam account, then watch any Embers of the Uncrowned stream with Drop",
    "src": "twitch-gql",
    "canais_vistos": [
-    "ruslan00100",
     "old_titan",
-    "defdog13",
+    "ruslan00100",
     "mrgeorgeremus",
+    "wegameallnight",
     "anoldgamer",
     "svinblackki"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 10,
+   "canais_na_categoria": 12,
    "vista_agora": true,
-   "visto_em": "2026-12-06T12:36:25Z"
+   "visto_em": "2026-12-06T12:53:50Z"
   },
   {
    "id": "25190902-6dea-486d-831b-d39cfb8d0fd1",
@@ -200,7 +200,7 @@
    "details_url": "https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5",
    "game": "Fortnite",
    "game_slug": "fortnite",
-   "game_box": null,
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/33214-120x160.jpg",
    "availability": "open",
    "channels": [],
    "canais_permitidos": 0,
@@ -223,18 +223,17 @@
    "descricao": "Tune into any Fortnite stream on Twitch between 9 AM ET on Saturday, December 5 and 9 AM ET on Monday, December 7 to earn the Solid Gold Jonesy Outfit. Drop is not exclusive to this campaign and can b",
    "src": "twitch-gql",
    "canais_vistos": [
-    "fijoss",
     "typicalgamer",
     "recrent",
     "rezonfn",
-    "darm724live",
-    "maertines",
-    "lyyyli_"
+    "1xtofuu",
+    "otakufansite",
+    "fortnite153mi"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 14,
+   "canais_na_categoria": 100,
    "vista_agora": true,
-   "visto_em": "2026-12-06T12:36:25Z"
+   "visto_em": "2026-12-06T12:53:50Z"
   },
   {
    "id": "796cabac-16a9-4d35-8efa-42394b7fe926",
@@ -269,17 +268,17 @@
    "descricao": "Rayman Legends Retold Launch is here! To celebrate, tune in to get an exclusive item: Kung Foot Collector Ball — 1 hour of watch time",
    "src": "twitch-gql",
    "canais_vistos": [
+    "rangerarea",
     "kwoli",
     "mythosofgaming",
-    "mnkway",
+    "flobivt",
     "guiguisan_",
-    "riagott",
-    "kryptonos"
+    "twipoold"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 49,
+   "canais_na_categoria": 50,
    "vista_agora": true,
-   "visto_em": "2026-12-06T12:36:25Z"
+   "visto_em": "2026-12-06T12:53:50Z"
   },
   {
    "id": "101c5286-f541-4183-bfa7-dd8eea691ed9",
@@ -337,15 +336,15 @@
    "canais_vistos": [
     "skonu",
     "icetrixxxx",
-    "itzthegreek",
-    "haruyoki21",
-    "fyreflarevt",
+    "ani_gaming2000",
+    "gamers_gie84",
+    "psyconeet",
     "dragonslurpee"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 30,
+   "canais_na_categoria": 31,
    "vista_agora": true,
-   "visto_em": "2026-12-06T12:36:25Z"
+   "visto_em": "2026-12-06T12:53:50Z"
   },
   {
    "id": "21cf91ef-20d7-11f0-ac3d-0a58a9feac02",
@@ -408,17 +407,17 @@
    "descricao": "The V3.8 Wuthering Waves Twitch Drops event has commenced!  By streaming Wuthering Waves, you enable your viewers to claim multiple rewards, including the Astrite!  Hasten to broadcast Wuthering Waves",
    "src": "twitch-gql",
    "canais_vistos": [
-    "minty_sweetness",
     "caroline0723333",
+    "minty_sweetness",
     "narutsuuu",
-    "ruinzran",
-    "mitsugix6",
+    "midnight_wolfy149",
+    "kiyose7431",
     "ryfast_manflame"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 55,
+   "canais_na_categoria": 60,
    "vista_agora": true,
-   "visto_em": "2026-12-06T12:36:25Z"
+   "visto_em": "2026-12-06T12:53:50Z"
   },
   {
    "id": "73a2d6a2-115f-4a0b-9a6a-979557dcc89e",
@@ -463,14 +462,14 @@
     "dakieksde",
     "lunateac",
     "raupling",
-    "chudxpickle",
-    "niit0_0",
-    "explorateur_de_mondes"
+    "meacco0202",
+    "the_ize_titan",
+    "tom8hirok"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 79,
+   "canais_na_categoria": 91,
    "vista_agora": true,
-   "visto_em": "2026-12-06T12:36:25Z"
+   "visto_em": "2026-12-06T12:53:50Z"
   },
   {
    "id": "03b4ee27-3aac-4d60-98f2-fb7225337744",
@@ -508,14 +507,14 @@
     "theharryn",
     "darkmatterrules",
     "invertlance",
-    "p41n_x",
+    "dairk0",
     "storymodegameslive",
     "terminator460"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 14,
+   "canais_na_categoria": 15,
    "vista_agora": true,
-   "visto_em": "2026-12-06T12:36:25Z"
+   "visto_em": "2026-12-06T12:53:50Z"
   },
   {
    "id": "ca4a8326-ec39-4203-a12d-aeb84b9fa6ff",
@@ -553,14 +552,14 @@
     "ponieass",
     "dreadw",
     "misaune",
-    "oscarina0ftime",
+    "gamuition",
     "streamstarfilms",
     "univers59"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 16,
    "vista_agora": true,
-   "visto_em": "2026-12-06T12:36:25Z"
+   "visto_em": "2026-12-06T12:53:50Z"
   },
   {
    "id": "dd930dcd-2a02-4d19-aef9-b94a4c297dd4",
@@ -598,14 +597,14 @@
     "wudijo",
     "rob2628",
     "vegadiablo",
-    "skullisland30",
-    "lilleyisonline",
-    "thehaagan"
+    "almerith",
+    "danny_kilian",
+    "sloedyd"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 99,
+   "canais_na_categoria": 100,
    "vista_agora": true,
-   "visto_em": "2026-12-06T12:36:25Z"
+   "visto_em": "2026-12-06T12:53:50Z"
   },
   {
    "id": "d0fca13c-f7cb-4256-9679-29cfa858411c",
@@ -682,17 +681,15 @@
    "descricao": "Important: Connect your Twitch account to your Blue Protocol: Star Resonance game account via the Drops connection page BEFORE claiming your Drops rewards.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "the4kiwshi",
     "noranekokuro0105",
     "h4b4kiry",
-    "sukuratv",
     "dropscopetv",
-    "tamiko_oct"
+    "sukuratv"
    ],
-   "canais_perguntados": 6,
-   "canais_na_categoria": 6,
+   "canais_perguntados": 4,
+   "canais_na_categoria": 4,
    "vista_agora": true,
-   "visto_em": "2026-12-06T12:36:25Z"
+   "visto_em": "2026-12-06T12:53:50Z"
   },
   {
    "id": "81832932-b560-4727-9fb3-5526f44c3815",
@@ -757,7 +754,7 @@
    "canais_perguntados": 5,
    "canais_na_categoria": 5,
    "vista_agora": true,
-   "visto_em": "2026-12-06T12:36:25Z"
+   "visto_em": "2026-12-06T12:53:50Z"
   },
   {
    "id": "a1fbeb48-f98d-49d4-845c-9591328aae55",
@@ -795,14 +792,14 @@
     "badgegets",
     "badgerewards",
     "weedboysl__",
-    "setohotate",
-    "badgezvous",
-    "acidrevenuettv"
+    "acidrevenuettv",
+    "badgesdrops_",
+    "badgezvous"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 12,
    "vista_agora": true,
-   "visto_em": "2026-12-06T12:36:25Z"
+   "visto_em": "2026-12-06T12:53:50Z"
   },
   {
    "id": "614327a0-43eb-4af0-ae41-4c28bdd9ab81",
@@ -837,17 +834,17 @@
    "descricao": "This badge was earned by subscribing or gifting a sub to an ACE COMBAT streamer.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "badgetobadge",
+    "texasich",
     "starlittlefps",
     "r20cs",
-    "narancia",
-    "xboxhellas",
-    "ugetsushiramine"
+    "ugetsushiramine",
+    "pandaflk",
+    "otoginue"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 16,
+   "canais_na_categoria": 18,
    "vista_agora": true,
-   "visto_em": "2026-12-06T12:36:25Z"
+   "visto_em": "2026-12-06T12:53:50Z"
   }
  ],
  "badges": [
