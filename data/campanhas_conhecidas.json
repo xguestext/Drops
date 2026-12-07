@@ -2,16 +2,16 @@
  "campanhas": {
   "03b4ee27-3aac-4d60-98f2-fb7225337744": {
    "availability": "open",
-   "canais_na_categoria": 20,
+   "canais_na_categoria": 23,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "appie",
     "bexvalentine",
     "theharryn",
-    "makihara8181",
-    "mana_n_00",
-    "subject11"
+    "eolvina",
+    "subject11",
+    "scz_one"
    ],
    "channels": [],
    "descricao": "Earning this reward is simple. You only need to link your IOI Account to your Twitch account and then watch a cumulative 1 hour of HITMAN World of Assassination on Twitch during the drop campaign dura",
@@ -43,20 +43,20 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-07T14:42:56Z"
+   "visto_em": "2026-12-07T15:00:30Z"
   },
   "101c5286-f541-4183-bfa7-dd8eea691ed9": {
    "availability": "open",
-   "canais_na_categoria": 31,
+   "canais_na_categoria": 34,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "itzthegreek",
     "moonglitta",
     "airin_volchik",
-    "tiocareca74",
-    "rain_anaive",
-    "hakka2525"
+    "ixxbobyxxi",
+    "lee4cmp",
+    "warcanixd"
    ],
    "channels": [],
    "descricao": "The First Descendant's Season 4 Episode 2 is now available! Tune in to our Twitch livestreams and earn exclusive Drops while you watch. Don't miss out on all the rewards waiting for you.",
@@ -109,20 +109,20 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-07T14:42:56Z"
+   "visto_em": "2026-12-07T15:00:30Z"
   },
   "21cf91ef-20d7-11f0-ac3d-0a58a9feac02": {
    "availability": "open",
-   "canais_na_categoria": 94,
+   "canais_na_categoria": 98,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
-    "ytgiul",
+    "maliwan",
     "desucoco",
-    "libardonii",
-    "abaratboon",
-    "kazuto_17805",
-    "louisgamerr"
+    "ytgiul",
+    "allkse",
+    "mirakapz97",
+    "jcrowgames"
    ],
    "channels": [],
    "descricao": "The V3.8 Wuthering Waves Twitch Drops event has commenced!  By streaming Wuthering Waves, you enable your viewers to claim multiple rewards, including the Astrite!  Hasten to broadcast Wuthering Waves",
@@ -182,20 +182,76 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-07T14:42:56Z"
+   "visto_em": "2026-12-07T15:00:30Z"
+  },
+  "320e921c-b221-4b31-ad50-3bd771164bc6": {
+   "availability": "open",
+   "canais_na_categoria": 6,
+   "canais_perguntados": 6,
+   "canais_permitidos": 0,
+   "canais_vistos": [
+    "flamuu",
+    "accent_and_attitudetv",
+    "threegremlinsinacoat"
+   ],
+   "channels": [],
+   "descricao": "We celebrate the release of the new Sisters Novitiate Class by having the Protector of Tertium Veteran Gear available once again!",
+   "details_url": "https://www.playdarktide.com/news/earn-twitch-drops",
+   "dono": "Fatshark",
+   "end_at": "2026-12-21T22:29:59.999Z",
+   "game": "Warhammer 40,000: Darktide",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/518873_IGDB-120x160.jpg",
+   "game_slug": "warhammer-40-000-darktide",
+   "id": "320e921c-b221-4b31-ad50-3bd771164bc6",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/0a731cfc-ddde-4ef6-9499-7c65852a826a.png",
+   "name": "Release Celebration",
+   "requer_sub": false,
+   "required_minutes": 60,
+   "resgate": "assistir 1h",
+   "reward_type": "game",
+   "rewards": [
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6afa5438-3f5e-4b03-a733-475dddd00cf0.png",
+     "minutes": 180,
+     "name": "PoT - Veteran - Headgear ",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/02eefede-bb4e-4e0e-9ba0-ccda57878596.png",
+     "minutes": 60,
+     "name": "PoT - Veteran - Legs",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b248b29f-6c9a-497b-9d05-5445d20d883b.png",
+     "minutes": 120,
+     "name": "PoT - Veteran - Chest",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    }
+   ],
+   "src": "twitch-gql",
+   "start_at": "2026-12-07T15:00:00Z",
+   "status": "ACTIVE",
+   "subs_necessarios": 0,
+   "tipo_premio": "game",
+   "vista_agora": true,
+   "visto_em": "2026-12-07T15:00:30Z"
   },
   "322d474e-d992-4c06-b906-81623587422f": {
    "availability": "open",
-   "canais_na_categoria": 38,
+   "canais_na_categoria": 45,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "humility",
     "huzounet",
     "barbe___douce",
-    "zimlesage",
-    "magnetor_tcg",
-    "zilyaste"
+    "lekeinz",
+    "zilyaste",
+    "drophouse21"
    ],
    "channels": [],
    "descricao": "From 12 p.m. (Paris time) on Monday, December 7, to 11:59 p.m. on Sunday, December 13, log in to Twitch to get your Ebony tokens!  The idea is simple: Watch 1 hour of streaming in the DOFUS, DOFUS Tou",
@@ -234,7 +290,7 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-07T14:42:56Z"
+   "visto_em": "2026-12-07T15:00:30Z"
   },
   "614327a0-43eb-4af0-ae41-4c28bdd9ab81": {
    "availability": "open",
@@ -242,11 +298,11 @@
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
+    "starlittlefps",
     "badgetobadge",
     "livebadge",
-    "badgeintel",
     "pupilobadges",
-    "feitmvp",
+    "yuriwut",
     "knyacki_heavyweight"
    ],
    "channels": [],
@@ -279,11 +335,11 @@
    "subs_necessarios": 1,
    "tipo_premio": "badge",
    "vista_agora": true,
-   "visto_em": "2026-12-07T14:42:56Z"
+   "visto_em": "2026-12-07T15:00:30Z"
   },
   "628c947f-c66c-420e-ba40-851d6f41bf87": {
    "availability": "open",
-   "canais_na_categoria": 63,
+   "canais_na_categoria": 64,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
@@ -387,11 +443,11 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-07T14:42:56Z"
+   "visto_em": "2026-12-07T15:00:30Z"
   },
   "73a2d6a2-115f-4a0b-9a6a-979557dcc89e": {
    "availability": "open",
-   "canais_na_categoria": 50,
+   "canais_na_categoria": 49,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
@@ -400,7 +456,7 @@
     "quiet_gameplay",
     "bct963_",
     "risky420",
-    "supa_solaris"
+    "khysario"
    ],
    "channels": [],
    "descricao": "Celebrate the release of Subnautica 2's Tar Trek update.\n\n*The items are provided as a blueprint and can be installed inside your base using the Habitat Builder Tool.",
@@ -439,20 +495,20 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-07T14:42:56Z"
+   "visto_em": "2026-12-07T15:00:30Z"
   },
   "796cabac-16a9-4d35-8efa-42394b7fe926": {
    "availability": "open",
-   "canais_na_categoria": 39,
+   "canais_na_categoria": 46,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "seroths",
     "jorantheviking",
     "olivotec",
-    "lil_aanna_",
     "draco232hdz",
-    "callprestizh"
+    "callprestizh",
+    "tetragabzi"
    ],
    "channels": [],
    "descricao": "Rayman Legends Retold Launch is here! To celebrate, tune in to get an exclusive item: Kung Foot Collector Ball — 1 hour of watch time",
@@ -484,17 +540,16 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-07T14:42:56Z"
+   "visto_em": "2026-12-07T15:00:30Z"
   },
   "81832932-b560-4727-9fb3-5526f44c3815": {
    "availability": "open",
-   "canais_na_categoria": 5,
-   "canais_perguntados": 5,
+   "canais_na_categoria": 4,
+   "canais_perguntados": 4,
    "canais_permitidos": 0,
    "canais_vistos": [
     "elodiieplays",
     "ikia87",
-    "ginnii99",
     "kokjiko",
     "ratcaille_officiel"
    ],
@@ -549,20 +604,20 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-07T14:42:56Z"
+   "visto_em": "2026-12-07T15:00:30Z"
   },
   "a1fbeb48-f98d-49d4-845c-9591328aae55": {
    "availability": "open",
-   "canais_na_categoria": 11,
+   "canais_na_categoria": 12,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "badgegets",
     "badgesdrops_",
-    "weedboysl__",
-    "liken_liekun",
+    "badgerewards",
     "cafeequente",
-    "badgezvous"
+    "badgezvous",
+    "liken_liekun"
    ],
    "channels": [],
    "descricao": "Subscribe or Gift a Sub to a Metaphor: ReFantazio streamer to earn the Gallica chat badge!",
@@ -594,7 +649,7 @@
    "subs_necessarios": 1,
    "tipo_premio": "badge",
    "vista_agora": true,
-   "visto_em": "2026-12-07T14:42:56Z"
+   "visto_em": "2026-12-07T15:00:30Z"
   },
   "be2b5dd9-cb17-43aa-b959-d2e3318df986": {
    "availability": "open",
@@ -603,8 +658,8 @@
    "canais_permitidos": 0,
    "canais_vistos": [
     "rknashy",
-    "n1trbl4",
     "develisha",
+    "n1trbl4",
     "spadea8805",
     "chijkito",
     "killaaaaaatv"
@@ -660,18 +715,18 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-07T14:42:56Z"
+   "visto_em": "2026-12-07T15:00:30Z"
   },
   "ca4a8326-ec39-4203-a12d-aeb84b9fa6ff": {
    "availability": "open",
-   "canais_na_categoria": 10,
+   "canais_na_categoria": 11,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "illevaswtor",
     "semperturtle",
     "admiral_revan",
-    "empedimi",
+    "realmillenniumgroup",
     "oscarina0ftime",
     "streamstarfilms"
    ],
@@ -705,20 +760,20 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-07T14:42:56Z"
+   "visto_em": "2026-12-07T15:00:30Z"
   },
   "d0fca13c-f7cb-4256-9679-29cfa858411c": {
    "availability": "open",
-   "canais_na_categoria": 8,
+   "canais_na_categoria": 7,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
+    "lumiiniere",
     "ice_s2__",
     "chocotinch",
-    "lumiiniere",
     "dropscopetv",
-    "ugym_tv",
-    "xingyezi0424"
+    "ririna2510",
+    "ugym_tv"
    ],
    "channels": [],
    "descricao": "Important: Connect your Twitch account to your Blue Protocol: Star Resonance game account via the Drops connection page BEFORE claiming your Drops rewards.",
@@ -792,7 +847,7 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-07T14:42:56Z"
+   "visto_em": "2026-12-07T15:00:30Z"
   },
   "dd930dcd-2a02-4d19-aef9-b94a4c297dd4": {
    "availability": "open",
@@ -803,9 +858,9 @@
     "rob2628",
     "annacakelive",
     "ladyonlyfails",
-    "saphir3xdjweiga",
-    "sinkduk_",
-    "thead80player"
+    "blancatsukiai",
+    "diablo_9_9_9",
+    "llck99ll"
    ],
    "channels": [],
    "descricao": "Earn the Jagged Impaler 2H polearm by watching Diablo IV content for 2 Hours!",
@@ -837,8 +892,8 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-07T14:42:56Z"
+   "visto_em": "2026-12-07T15:00:30Z"
   }
  },
- "updated_at": "2026-12-07T14:42:56Z"
+ "updated_at": "2026-12-07T15:00:30Z"
 }
