@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-08T01:25:31Z",
+ "updated_at": "2026-12-08T01:43:04Z",
  "ok": true,
  "source": "twitch-gql",
- "source_updated": "2026-12-08T01:25:31Z",
+ "source_updated": "2026-12-08T01:43:04Z",
  "counts": {
   "total": 15,
   "upcoming": 0,
@@ -10,80 +10,80 @@
   "game_drops": 13,
   "platform": 2,
   "badges": 4,
-  "fechadas_descartadas": 89,
-  "so_canais_escolhidos": 3,
+  "fechadas_descartadas": 88,
+  "so_canais_escolhidos": 2,
   "badges_de_canal": 86,
   "so_sub": 2,
   "sem_permissao_info": 0,
-  "fora_da_lista": 50,
+  "fora_da_lista": 55,
   "categorias_olhadas": 142,
   "categorias_com_drop": 88,
-  "canais_perguntados": 399,
-  "vistas_agora": 14,
+  "canais_perguntados": 392,
+  "vistas_agora": 15,
   "lembradas": 0
  },
  "campaigns": [
   {
-   "availability": "open",
-   "canais_na_categoria": 2,
-   "canais_perguntados": 2,
-   "canais_permitidos": 0,
-   "canais_vistos": [
-    "nuusli",
-    "gam3rhau5"
-   ],
-   "channels": [],
-   "descricao": "Watch Embers of the Uncrowned live streams during the Steam Playtest and earn in-game rewards! \n\nLink your Twitch account to your Steam account, then watch any Embers of the Uncrowned stream with Drop",
-   "details_url": "https://embersoftheuncrowned.nexon.com/drops/twitch",
-   "dono": "Nexon",
-   "end_at": "2026-12-08T22:59:59.999Z",
-   "game": "Embers of the Uncrowned",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/488001825_IGDB-120x160.jpg",
-   "game_slug": "embers-of-the-uncrowned",
    "id": "ad65141f-2e7c-48d0-b104-2ec938999d21",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/default.png",
    "name": "EOTU Global Test Day5",
-   "requer_sub": false,
+   "status": "ACTIVE",
+   "start_at": "2026-12-07T23:00:00Z",
+   "end_at": "2026-12-08T22:59:59.999Z",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/default.png",
+   "details_url": "https://embersoftheuncrowned.nexon.com/drops/twitch",
+   "game": "Embers of the Uncrowned",
+   "game_slug": "embers-of-the-uncrowned",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/488001825_IGDB-120x160.jpg",
+   "availability": "open",
+   "channels": [],
+   "canais_permitidos": 0,
    "required_minutes": 15,
+   "requer_sub": false,
+   "subs_necessarios": 0,
    "resgate": "assistir 15 min",
    "reward_type": "game",
+   "tipo_premio": "game",
    "rewards": [
     {
+     "name": "Twitch Drops Gift 1st",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e3dd125b-683c-4526-9274-316c053ca4bc.png",
      "minutes": 15,
-     "name": "Twitch Drops Gift 1st",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "Twitch Drops Gift 2nd",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c635f7d7-1d60-4d5f-8bd4-f04df4ba09ea.png",
      "minutes": 30,
-     "name": "Twitch Drops Gift 2nd",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "Twitch Drops Gift 3rd",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a934232f-643a-4f83-bb72-c6c10dd36fc4.png",
      "minutes": 60,
-     "name": "Twitch Drops Gift 3rd",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "Twitch Drops Gift Final",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/923cdb39-7747-424d-b308-23fed3b21fd4.png",
      "minutes": 120,
-     "name": "Twitch Drops Gift Final",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     }
    ],
+   "dono": "Nexon",
+   "descricao": "Watch Embers of the Uncrowned live streams during the Steam Playtest and earn in-game rewards! \n\nLink your Twitch account to your Steam account, then watch any Embers of the Uncrowned stream with Drop",
    "src": "twitch-gql",
-   "start_at": "2026-12-07T23:00:00Z",
-   "status": "ACTIVE",
-   "subs_necessarios": 0,
-   "tipo_premio": "game",
-   "vista_agora": false,
-   "visto_em": "2026-12-08T01:08:07Z"
+   "canais_vistos": [
+    "essbeevee",
+    "yamx_rey"
+   ],
+   "canais_perguntados": 2,
+   "canais_na_categoria": 2,
+   "vista_agora": true,
+   "visto_em": "2026-12-08T01:43:04Z"
   },
   {
    "id": "796cabac-16a9-4d35-8efa-42394b7fe926",
@@ -119,16 +119,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "dexbonus",
-    "jayjo_capone",
+    "ursuchapeach",
     "mrkrakottefr",
-    "inteur",
-    "cavaleirobrl",
-    "alphajuly"
+    "spotmassaa",
+    "alphajuly",
+    "the_t_juan"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 45,
+   "canais_na_categoria": 44,
    "vista_agora": true,
-   "visto_em": "2026-12-08T01:25:31Z"
+   "visto_em": "2026-12-08T01:43:04Z"
   },
   {
    "id": "628c947f-c66c-420e-ba40-851d6f41bf87",
@@ -229,14 +229,14 @@
     "xyko_tv",
     "iiizwerg",
     "fullthrottledg",
-    "thelions_gate",
-    "ziffletron99",
-    "aimlessgunner420"
+    "fantasy_tortilla",
+    "slick_b007",
+    "thelions_gate"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 80,
+   "canais_na_categoria": 72,
    "vista_agora": true,
-   "visto_em": "2026-12-08T01:25:31Z"
+   "visto_em": "2026-12-08T01:43:04Z"
   },
   {
    "id": "101c5286-f541-4183-bfa7-dd8eea691ed9",
@@ -294,15 +294,15 @@
    "canais_vistos": [
     "skyy",
     "euphoricpandaa",
-    "starletharley",
+    "evans_speedwagon",
+    "nfzurweak",
     "dragonslurpee",
-    "frankiebaybee",
     "xxassassingamexx"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 27,
+   "canais_na_categoria": 25,
    "vista_agora": true,
-   "visto_em": "2026-12-08T01:25:31Z"
+   "visto_em": "2026-12-08T01:43:04Z"
   },
   {
    "id": "21cf91ef-20d7-11f0-ac3d-0a58a9feac02",
@@ -370,12 +370,12 @@
     "tubey",
     "quantavionplays",
     "crazyrachii",
-    "granbarza"
+    "chinchillenttv"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 72,
+   "canais_na_categoria": 77,
    "vista_agora": true,
-   "visto_em": "2026-12-08T01:25:31Z"
+   "visto_em": "2026-12-08T01:43:04Z"
   },
   {
    "id": "73a2d6a2-115f-4a0b-9a6a-979557dcc89e",
@@ -419,15 +419,15 @@
    "canais_vistos": [
     "garukubluemoon",
     "coinfurytv",
-    "tizfizzy",
-    "brxken_devil",
-    "xdeeznugz",
-    "a_nomadic_gamer"
+    "enoch_vt",
+    "carmenmnm",
+    "menelik73",
+    "brxken_devil"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 95,
+   "canais_na_categoria": 99,
    "vista_agora": true,
-   "visto_em": "2026-12-08T01:25:31Z"
+   "visto_em": "2026-12-08T01:43:04Z"
   },
   {
    "id": "03b4ee27-3aac-4d60-98f2-fb7225337744",
@@ -462,17 +462,17 @@
    "descricao": "Earning this reward is simple. You only need to link your IOI Account to your Twitch account and then watch a cumulative 1 hour of HITMAN World of Assassination on Twitch during the drop campaign dura",
    "src": "twitch-gql",
    "canais_vistos": [
-    "mungadungalis",
     "theharryn",
     "durexfactory",
-    "nytmare_95",
+    "stides40oz866",
     "shnortyshnort",
-    "owen_anderson1"
+    "owen_anderson1",
+    "kerman7_"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 19,
+   "canais_na_categoria": 20,
    "vista_agora": true,
-   "visto_em": "2026-12-08T01:25:31Z"
+   "visto_em": "2026-12-08T01:43:04Z"
   },
   {
    "id": "057f9d8a-8ec2-436e-9fd1-8723e7f27eb2",
@@ -512,7 +512,7 @@
    "canais_perguntados": 1,
    "canais_na_categoria": 1,
    "vista_agora": true,
-   "visto_em": "2026-12-08T01:25:31Z"
+   "visto_em": "2026-12-08T01:43:04Z"
   },
   {
    "id": "ca4a8326-ec39-4203-a12d-aeb84b9fa6ff",
@@ -551,13 +551,13 @@
     "nothinnerdy",
     "josiedearly",
     "rob420wars",
-    "rebelchica",
-    "bladestinger"
+    "crowinter",
+    "aesrain"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 24,
    "vista_agora": true,
-   "visto_em": "2026-12-08T01:25:31Z"
+   "visto_em": "2026-12-08T01:43:04Z"
   },
   {
    "id": "dd930dcd-2a02-4d19-aef9-b94a4c297dd4",
@@ -595,14 +595,14 @@
     "rob2628",
     "daniel_gallante",
     "aoelena",
-    "lunaticqb",
-    "argpirate",
-    "nxtoy"
+    "kriiimo_rk",
+    "lenkautsugii9",
+    "take_03"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 96,
    "vista_agora": true,
-   "visto_em": "2026-12-08T01:25:31Z"
+   "visto_em": "2026-12-08T01:43:04Z"
   },
   {
    "id": "320e921c-b221-4b31-ad50-3bd771164bc6",
@@ -652,14 +652,14 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "melizande",
-    "doppelzinho",
-    "bronhart",
-    "playgamerex1001"
+    "lilangelchan",
+    "junesindo",
+    "foolypercival"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 95,
+   "canais_na_categoria": 97,
    "vista_agora": true,
-   "visto_em": "2026-12-08T01:25:31Z"
+   "visto_em": "2026-12-08T01:43:04Z"
   },
   {
    "id": "d0fca13c-f7cb-4256-9679-29cfa858411c",
@@ -736,13 +736,12 @@
    "descricao": "Important: Connect your Twitch account to your Blue Protocol: Star Resonance game account via the Drops connection page BEFORE claiming your Drops rewards.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "dropscopetv",
-    "mercy_melody"
+    "dropscopetv"
    ],
-   "canais_perguntados": 2,
-   "canais_na_categoria": 2,
+   "canais_perguntados": 1,
+   "canais_na_categoria": 1,
    "vista_agora": true,
-   "visto_em": "2026-12-08T01:25:31Z"
+   "visto_em": "2026-12-08T01:43:04Z"
   },
   {
    "id": "81832932-b560-4727-9fb3-5526f44c3815",
@@ -798,17 +797,16 @@
    "descricao": "December update",
    "src": "twitch-gql",
    "canais_vistos": [
-    "elodiieplays",
     "kokjiko",
+    "elodiieplays",
     "diedagaingaming",
     "dragonsmoke420",
-    "welshscyther97",
-    "isyzygyii"
+    "welshscyther97"
    ],
-   "canais_perguntados": 6,
-   "canais_na_categoria": 6,
+   "canais_perguntados": 5,
+   "canais_na_categoria": 5,
    "vista_agora": true,
-   "visto_em": "2026-12-08T01:25:31Z"
+   "visto_em": "2026-12-08T01:43:04Z"
   },
   {
    "id": "a1fbeb48-f98d-49d4-845c-9591328aae55",
@@ -851,9 +849,9 @@
     "gregothethighgod"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 16,
+   "canais_na_categoria": 17,
    "vista_agora": true,
-   "visto_em": "2026-12-08T01:25:31Z"
+   "visto_em": "2026-12-08T01:43:04Z"
   },
   {
    "id": "614327a0-43eb-4af0-ae41-4c28bdd9ab81",
@@ -891,14 +889,14 @@
     "badgecollected",
     "starlittlefps",
     "goobers515",
-    "itzonsra",
     "feitmvp",
-    "zedserious"
+    "zedserious",
+    "karmathehitmankitsune"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 30,
+   "canais_na_categoria": 28,
    "vista_agora": true,
-   "visto_em": "2026-12-08T01:25:31Z"
+   "visto_em": "2026-12-08T01:43:04Z"
   }
  ],
  "badges": [
