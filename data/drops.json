@@ -1,73 +1,28 @@
 {
- "updated_at": "2026-12-09T10:46:25Z",
+ "updated_at": "2026-12-09T11:03:59Z",
  "ok": true,
  "source": "twitch-gql",
- "source_updated": "2026-12-09T10:46:25Z",
+ "source_updated": "2026-12-09T11:03:59Z",
  "counts": {
-  "total": 22,
+  "total": 21,
   "upcoming": 0,
-  "active": 22,
-  "game_drops": 19,
+  "active": 21,
+  "game_drops": 18,
   "platform": 3,
   "badges": 4,
-  "fechadas_descartadas": 60,
+  "fechadas_descartadas": 62,
   "so_canais_escolhidos": 2,
-  "badges_de_canal": 58,
+  "badges_de_canal": 60,
   "so_sub": 2,
   "sem_permissao_info": 0,
-  "fora_da_lista": 51,
+  "fora_da_lista": 56,
   "categorias_olhadas": 148,
   "categorias_com_drop": 93,
-  "canais_perguntados": 406,
-  "vistas_agora": 21,
+  "canais_perguntados": 404,
+  "vistas_agora": 20,
   "lembradas": 0
  },
  "campaigns": [
-  {
-   "id": "796cabac-16a9-4d35-8efa-42394b7fe926",
-   "name": "RLR Launch Drops",
-   "status": "ACTIVE",
-   "start_at": "2026-12-02T11:00:00Z",
-   "end_at": "2026-12-09T10:59:59.999Z",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/f337f20a-0587-4ad6-a639-3413edc8ee5a.png",
-   "details_url": "https://drops-register.ubi.com/#/en-US",
-   "game": "Rayman Legends Retold",
-   "game_slug": "rayman-legends-retold",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/436018782_IGDB-120x160.jpg",
-   "availability": "open",
-   "channels": [],
-   "canais_permitidos": 0,
-   "required_minutes": 60,
-   "requer_sub": false,
-   "subs_necessarios": 0,
-   "resgate": "assistir 1h",
-   "reward_type": "game",
-   "tipo_premio": "game",
-   "rewards": [
-    {
-     "name": "Kung Foot Collector Ball",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b125ea83-d0cb-4307-a156-27dcce18f3db.png",
-     "minutes": 60,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    }
-   ],
-   "dono": "Ubisoft",
-   "descricao": "Rayman Legends Retold Launch is here! To celebrate, tune in to get an exclusive item: Kung Foot Collector Ball — 1 hour of watch time",
-   "src": "twitch-gql",
-   "canais_vistos": [
-    "bubuchenbois",
-    "viev",
-    "bigbrotheerr",
-    "onemorerow",
-    "recik91cz",
-    "atonnie"
-   ],
-   "canais_perguntados": 6,
-   "canais_na_categoria": 20,
-   "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
-  },
   {
    "id": "628c947f-c66c-420e-ba40-851d6f41bf87",
    "name": "Winter Drops - Stage 2",
@@ -167,14 +122,14 @@
     "conair4545",
     "kingtydus",
     "jarh3ad_tv",
-    "nolimit08_ttv",
-    "nyllux87",
-    "fortyscent"
+    "fortyscent",
+    "007nase",
+    "thehexedones"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 43,
+   "canais_na_categoria": 42,
    "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
+   "visto_em": "2026-12-09T11:03:59Z"
   },
   {
    "id": "101c5286-f541-4183-bfa7-dd8eea691ed9",
@@ -238,9 +193,9 @@
     "coffeescorpio3"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 25,
+   "canais_na_categoria": 28,
    "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
+   "visto_em": "2026-12-09T11:03:59Z"
   },
   {
    "id": "7b518de0-36ee-440d-9a5e-4c8360268773",
@@ -298,12 +253,13 @@
    "canais_vistos": [
     "texa_ru",
     "develisha",
-    "uiuox"
+    "uiuox",
+    "tirarin1126"
    ],
-   "canais_perguntados": 3,
-   "canais_na_categoria": 3,
+   "canais_perguntados": 4,
+   "canais_na_categoria": 4,
    "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
+   "visto_em": "2026-12-09T11:03:59Z"
   },
   {
    "id": "21cf91ef-20d7-11f0-ac3d-0a58a9feac02",
@@ -366,17 +322,17 @@
    "descricao": "The V3.8 Wuthering Waves Twitch Drops event has commenced!  By streaming Wuthering Waves, you enable your viewers to claim multiple rewards, including the Astrite!  Hasten to broadcast Wuthering Waves",
    "src": "twitch-gql",
    "canais_vistos": [
-    "hyper2374",
-    "angrytestie",
     "miroichii",
+    "angrytestie",
+    "thepeper21",
     "trx_deathy",
-    "mokuya987",
-    "misakimui6120"
+    "misakimui6120",
+    "bobobogod"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 31,
    "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
+   "visto_em": "2026-12-09T11:03:59Z"
   },
   {
    "id": "73a2d6a2-115f-4a0b-9a6a-979557dcc89e",
@@ -418,17 +374,17 @@
    "descricao": "Celebrate the release of Subnautica 2's Tar Trek update.\n\n*The items are provided as a blueprint and can be installed inside your base using the Habitat Builder Tool.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "missfiefie",
     "quiet_gameplay",
+    "missfiefie",
     "mediocremischief",
+    "xmadeheat",
     "urn1ghtm4re234",
-    "fff4de",
-    "mistressloona"
+    "fff4de"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 28,
+   "canais_na_categoria": 30,
    "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
+   "visto_em": "2026-12-09T11:03:59Z"
   },
   {
    "id": "03b4ee27-3aac-4d60-98f2-fb7225337744",
@@ -468,12 +424,12 @@
     "jimmythickness",
     "derr4you",
     "mocoempire",
-    "panxlo_infinity"
+    "cuperrv"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 11,
    "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
+   "visto_em": "2026-12-09T11:03:59Z"
   },
   {
    "availability": "open",
@@ -550,15 +506,15 @@
    "canais_vistos": [
     "ponieass",
     "dreadw",
-    "serenedarkness23",
-    "eothynne",
-    "umbraaxi",
-    "fortunaviking"
+    "noxremi",
+    "bigjo33fr",
+    "fortunaviking",
+    "serenedarkness23"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 7,
    "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
+   "visto_em": "2026-12-09T11:03:59Z"
   },
   {
    "id": "dd930dcd-2a02-4d19-aef9-b94a4c297dd4",
@@ -593,17 +549,17 @@
    "descricao": "Earn the Jagged Impaler 2H polearm by watching Diablo IV content for 2 Hours!",
    "src": "twitch-gql",
    "canais_vistos": [
-    "fame_",
-    "eliramidnight",
     "makindoe",
-    "crystalenya",
+    "eliramidnight",
+    "sartar_",
+    "ggsh720",
     "mariooderso87",
-    "xsneakysxfr"
+    "razielfi"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 97,
+   "canais_na_categoria": 99,
    "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
+   "visto_em": "2026-12-09T11:03:59Z"
   },
   {
    "id": "320e921c-b221-4b31-ad50-3bd771164bc6",
@@ -654,14 +610,14 @@
    "canais_vistos": [
     "kokola",
     "ivy_",
-    "c4sk3r",
-    "chaplaindagon",
-    "armedintruder"
+    "armedintruder",
+    "brynls",
+    "dogbentobox"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 55,
+   "canais_na_categoria": 56,
    "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
+   "visto_em": "2026-12-09T11:03:59Z"
   },
   {
    "id": "57586c53-34e9-4a96-a716-752ed8a4a6c5",
@@ -726,15 +682,15 @@
    "canais_vistos": [
     "aimlul",
     "diffizzle",
-    "wprotvbanke",
-    "fukouna__meks",
-    "andytoowavy",
-    "superspacettv"
+    "nirv",
+    "deadethic",
+    "push_with_style",
+    "yunnycheese"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 93,
+   "canais_na_categoria": 91,
    "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
+   "visto_em": "2026-12-09T11:03:59Z"
   },
   {
    "id": "d0fca13c-f7cb-4256-9679-29cfa858411c",
@@ -811,15 +767,16 @@
    "descricao": "Important: Connect your Twitch account to your Blue Protocol: Star Resonance game account via the Drops connection page BEFORE claiming your Drops rewards.",
    "src": "twitch-gql",
    "canais_vistos": [
+    "mochizuki_aoi_",
     "mettyamattya3",
-    "dropscopetv",
     "noranekokuro0105",
-    "mochizuki_aoi_"
+    "dropscopetv",
+    "sonchqn"
    ],
-   "canais_perguntados": 4,
-   "canais_na_categoria": 4,
+   "canais_perguntados": 5,
+   "canais_na_categoria": 5,
    "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
+   "visto_em": "2026-12-09T11:03:59Z"
   },
   {
    "id": "81832932-b560-4727-9fb3-5526f44c3815",
@@ -881,7 +838,7 @@
    "canais_perguntados": 2,
    "canais_na_categoria": 2,
    "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
+   "visto_em": "2026-12-09T11:03:59Z"
   },
   {
    "id": "2878d5f2-a43a-4544-9990-e84d9044da95",
@@ -937,17 +894,17 @@
    "descricao": "Get exclusive rewards for viewing Warhammer 40,000: Rogue Trader Twitch broadcasts.\nEarn three unique items to use in any of yours playthroughs! \nAlso you'll get DLC1, DLC2 and DLC3 Twitch Drops! In a",
    "src": "twitch-gql",
    "canais_vistos": [
+    "burkeblack",
     "nerdragefred",
     "walsp",
-    "nutellniy",
     "eruannonhalfelf",
-    "konst97bob",
-    "iraeda"
+    "thornsandnailsgaming",
+    "konst97bob"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 22,
+   "canais_na_categoria": 21,
    "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
+   "visto_em": "2026-12-09T11:03:59Z"
   },
   {
    "id": "d29dc79b-5b55-4ed3-8b55-da1606c5aa98",
@@ -1034,14 +991,14 @@
     "xicanmeow",
     "cozygamingcave_",
     "mishmash",
-    "kittenpaws90ttv",
-    "dino2pia",
-    "cozyworldofash"
+    "cozyworldofash",
+    "wladbro",
+    "owlmammab"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 51,
+   "canais_na_categoria": 50,
    "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
+   "visto_em": "2026-12-09T11:03:59Z"
   },
   {
    "id": "9bf36109-df42-4cb5-99fe-966e88f3830d",
@@ -1093,14 +1050,14 @@
     "leyzargamingviews",
     "froggyphd",
     "arjent4",
+    "baron_von_vault",
     "kingofzerec",
-    "b0uzmanfr",
-    "majorsarcastic"
+    "hellboy610"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 48,
+   "canais_na_categoria": 49,
    "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
+   "visto_em": "2026-12-09T11:03:59Z"
   },
   {
    "id": "b46bee93-d30a-459c-b004-a8a7f44a93cd",
@@ -1158,7 +1115,7 @@
    "canais_vistos": [
     "captaingti",
     "drops_online",
-    "gooodbunny",
+    "bs_razorback26",
     "lf3args",
     "elodiieplays",
     "iamblackout1h"
@@ -1166,7 +1123,7 @@
    "canais_perguntados": 6,
    "canais_na_categoria": 7,
    "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
+   "visto_em": "2026-12-09T11:03:59Z"
   },
   {
    "id": "4548857f-462e-45b2-8c85-b696a4aa4916",
@@ -1250,17 +1207,17 @@
    "descricao": "Watch any The Outlast Trials Stream to acquire exclusive Twitch Drop items in celebration of the launch of Season 8: Project Cerberus! You can play solo or in groups of up to 4 players, enjoy the Ther",
    "src": "twitch-gql",
    "canais_vistos": [
-    "lady_v3ng3ance",
-    "tinyarcadia",
-    "its_hellzy",
-    "njfslowburn",
-    "anabanana2302",
-    "crypticzz_70"
+    "kotzwurst",
+    "toraburulive",
+    "shadyazttv",
+    "duckboimaster",
+    "iamaannj",
+    "alphamaster691"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 80,
    "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
+   "visto_em": "2026-12-09T11:03:59Z"
   },
   {
    "id": "a1fbeb48-f98d-49d4-845c-9591328aae55",
@@ -1297,15 +1254,15 @@
    "canais_vistos": [
     "badgegets",
     "badgesdrops_",
-    "badgerewards",
-    "elbuenbig",
+    "weedboysl__",
+    "hallofbadges",
     "astrakaylani",
     "badgezvous"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 9,
+   "canais_na_categoria": 8,
    "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
+   "visto_em": "2026-12-09T11:03:59Z"
   },
   {
    "id": "614327a0-43eb-4af0-ae41-4c28bdd9ab81",
@@ -1348,9 +1305,9 @@
     "ugetsushiramine"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 14,
+   "canais_na_categoria": 13,
    "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
+   "visto_em": "2026-12-09T11:03:59Z"
   },
   {
    "id": "691c0a1a-f2c5-4fe1-85a8-09ed60023a04",
@@ -1393,16 +1350,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "shinyatheninja",
-    "streamdatabase",
     "lyesval",
-    "kittykatonurlap",
-    "frieren__s",
-    "gazilliona1re"
+    "badgecollectors",
+    "trivento79",
+    "jodytrees420",
+    "grungetv_"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 89,
+   "canais_na_categoria": 94,
    "vista_agora": true,
-   "visto_em": "2026-12-09T10:46:25Z"
+   "visto_em": "2026-12-09T11:03:59Z"
   }
  ],
  "badges": [
