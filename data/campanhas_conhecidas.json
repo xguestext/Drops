@@ -47,16 +47,16 @@
   },
   "026b7dde-3029-4829-a2cc-099fe42b3697": {
    "availability": "open",
-   "canais_na_categoria": 91,
+   "canais_na_categoria": 94,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "house",
     "deathangelde_tv",
-    "the5star",
-    "djbetky",
-    "playhubbr",
-    "thelostsurfer04"
+    "punkasschris",
+    "helfire4",
+    "theconservativehipppie",
+    "therealsarcasmo"
    ],
    "channels": [],
    "descricao": "The holiday season is here, and so are festive Twitch Drops! Celebrate the season by watching any Drops-enabled Star Citizen stream for two hours to unlock the Piconalia Sweater, and four hours to add",
@@ -102,32 +102,32 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "027ef9f8-bbb7-4e9f-90c6-81f94eea4fd2": {
    "availability": "open",
-   "canais_na_categoria": 99,
+   "canais_na_categoria": 97,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "jasontheween",
     "supertf",
     "jltomy",
-    "klaire",
-    "rhaychuu",
+    "serimm11",
     "canerkrd",
+    "misurukawaii",
     "vargskelethor",
     "jogabilidade",
     "touskitv",
     "dirkneuenfelszwo",
-    "doktorfroid",
     "guyjudge",
-    "trikslyr",
-    "echo_vt",
+    "doktorfroid",
+    "datensheeva",
+    "kat14vt",
     "xrosexknight",
+    "masterquesttcg",
     "chankookiee",
     "red8980",
-    "acostatcg",
     "nightcraneltv"
    ],
    "channels": [],
@@ -174,7 +174,7 @@
    "subs_necessarios": 1,
    "tipo_premio": "platform",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "0351a80a-95bc-4cac-ad1e-66a174fa2df7": {
    "availability": "open",
@@ -228,20 +228,20 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "03b4ee27-3aac-4d60-98f2-fb7225337744": {
    "availability": "open",
-   "canais_na_categoria": 12,
+   "canais_na_categoria": 11,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "theharryn",
     "wolfe0709",
-    "unravel_games",
+    "demendeh",
+    "daddyslumber",
     "sheriffistg",
-    "random_gtv",
-    "daddyslumber"
+    "random_gtv"
    ],
    "channels": [],
    "descricao": "Earning this reward is simple. You only need to link your IOI Account to your Twitch account and then watch a cumulative 1 hour of HITMAN World of Assassination on Twitch during the drop campaign dura",
@@ -273,7 +273,47 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
+  },
+  "057f9d8a-8ec2-436e-9fd1-8723e7f27eb2": {
+   "availability": "open",
+   "canais_na_categoria": 1,
+   "canais_perguntados": 1,
+   "canais_permitidos": 0,
+   "canais_vistos": [
+    "zeromizkun"
+   ],
+   "channels": [],
+   "descricao": "First Loop Beta Test",
+   "details_url": "https://rewindingcadence.com/act/drops.html#bind",
+   "dono": "Saroasis Studios",
+   "end_at": "2026-12-14T15:59:59.999Z",
+   "game": "Rewinding Cadence",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/551863622_IGDB-120x160.jpg",
+   "game_slug": "rewinding-cadence",
+   "id": "057f9d8a-8ec2-436e-9fd1-8723e7f27eb2",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/b78d4b8b-bd13-4136-beed-d3db63c448fe.jpeg",
+   "name": "First Loop Beta Test",
+   "requer_sub": false,
+   "required_minutes": 15,
+   "resgate": "assistir 15 min",
+   "reward_type": "game",
+   "rewards": [
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/04800dc0-9f06-42f1-acce-7dfd0f08fc88.jpeg",
+     "minutes": 15,
+     "name": "Closed Beta Raffle Ticket",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    }
+   ],
+   "src": "twitch-gql",
+   "start_at": "2026-12-08T01:00:00Z",
+   "status": "ACTIVE",
+   "subs_necessarios": 0,
+   "tipo_premio": "game",
+   "vista_agora": true,
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "06643630-c2e3-4254-975c-e8982a348519": {
    "availability": "open",
@@ -283,10 +323,10 @@
    "canais_vistos": [
     "mulisious",
     "therealyx",
-    "djswole_",
-    "mr_person00",
-    "pooisyummy56",
-    "bestlockn"
+    "krovisual",
+    "bestlockn",
+    "mattattack2141",
+    "ninja17311"
    ],
    "channels": [],
    "descricao": "Watch 1 Hour - 2 XP Boosts & 1 Scav Crate\nWatch 2 Hours - 4 XP Boosts + 3 Day Champion Status +  2 Scavenger Crates\nWatch 4 Hours - 4 XP Boosts  + 7 Day Champion Status + 4 Scavenger Crates",
@@ -332,19 +372,19 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "2878d5f2-a43a-4544-9990-e84d9044da95": {
    "availability": "open",
-   "canais_na_categoria": 19,
+   "canais_na_categoria": 21,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "therealbereel",
     "otrod1e",
     "sniperpanda118",
-    "evelyn_hresvelg",
-    "frostfox22101",
+    "auryxthedragon",
+    "kerguhlgames",
     "iraeda"
    ],
    "channels": [],
@@ -398,7 +438,7 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "320e921c-b221-4b31-ad50-3bd771164bc6": {
    "availability": "open",
@@ -408,9 +448,9 @@
    "canais_vistos": [
     "lawlman",
     "bibibiscuitch",
-    "thehomiecaleb",
-    "osmosiscrohns",
-    "dadestroyah"
+    "synthionic",
+    "nothiel",
+    "thebunrun"
    ],
    "channels": [],
    "descricao": "We celebrate the release of the new Sisters Novitiate Class by having the Protector of Tertium Veteran Gear available once again!",
@@ -456,16 +496,16 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "36aac427-202e-4045-bf6b-ce4e92dab027": {
    "availability": "open",
-   "canais_na_categoria": 93,
+   "canais_na_categoria": 91,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
-    "rickophile",
-    "1ghostturtle4"
+    "jtfjojo",
+    "green4pirate"
    ],
    "channels": [],
    "descricao": "There’s nothing a pirate on the Sea of Thieves likes more than free loot – and with Twitch Drops, you can claim some just by linking your Twitch account to your Sea of Thieves account and tuning in to",
@@ -532,7 +572,7 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "383f794d-67d0-4505-af70-374c6cd301f3": {
    "availability": "open",
@@ -540,12 +580,12 @@
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
-    "snowchickengod",
+    "kaeysi",
     "cerisabyss",
-    "soymistergamer",
-    "vulgartabby",
-    "tragic83",
-    "kakurenbo"
+    "commanderbriggs",
+    "mintyabbeeey",
+    "wolvesofrevolution",
+    "fenrirofnevermore"
    ],
    "channels": [],
    "descricao": "Subscribe or gift a sub to a Warframe creator during the launch of Warframe: Tau to earn the Brysko chat badge!",
@@ -577,20 +617,20 @@
    "subs_necessarios": 1,
    "tipo_premio": "badge",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "4548857f-462e-45b2-8c85-b696a4aa4916": {
    "availability": "open",
-   "canais_na_categoria": 93,
+   "canais_na_categoria": 94,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "king_draigo",
     "monsterkat36tv",
     "kendork",
-    "gamergirlbelll",
-    "raynee99",
-    "jon_the_wildcard"
+    "jon_the_wildcard",
+    "burn14me",
+    "mrskittiekatt"
    ],
    "channels": [],
    "descricao": "Watch any The Outlast Trials Stream to acquire exclusive Twitch Drop items in celebration of the launch of Season 8: Project Cerberus! You can play solo or in groups of up to 4 players, enjoy the Ther",
@@ -671,20 +711,20 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "508cb653-09d9-4ef9-b036-a25faf637461": {
    "availability": "open",
-   "canais_na_categoria": 97,
+   "canais_na_categoria": 100,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "invain",
     "ebiko",
-    "kana",
-    "freetitude",
-    "crystalaura_606",
-    "urielgee"
+    "argenie",
+    "angelbear__",
+    "kirakiradesho",
+    "kiiittttt"
    ],
    "channels": [],
    "descricao": "Watch streams, earn rewards! Participate in Twitch Drops to unlock exclusive viewer rewards!",
@@ -744,20 +784,20 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "57586c53-34e9-4a96-a716-752ed8a4a6c5": {
    "availability": "open",
-   "canais_na_categoria": 97,
+   "canais_na_categoria": 96,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "wallah",
     "drewskys",
-    "j_blow",
-    "astealle",
-    "twigwarrior",
-    "steveodapartyhoe"
+    "ifrostbolt",
+    "captainwolfgard",
+    "itsboxmaker",
+    "salty_lemon724"
    ],
    "channels": [],
    "descricao": "Symbiosis has arrived and you can earn four exclusive cosmetic rewards for tuning in to anyone streaming Marathon.\n\nAll rewards will be available in players' inbox in Marathon. You must link your Bung",
@@ -817,18 +857,18 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "61189a53-dae5-49f4-9e01-f76817f7c1eb": {
    "availability": "open",
-   "canais_na_categoria": 11,
+   "canais_na_categoria": 13,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "drac30",
     "goobertalkradio",
     "jpcypher",
-    "tobybentobox",
+    "callmedonks",
     "cordlesspotato",
     "lilsneezyttv"
    ],
@@ -869,19 +909,19 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "614327a0-43eb-4af0-ae41-4c28bdd9ab81": {
    "availability": "open",
-   "canais_na_categoria": 24,
+   "canais_na_categoria": 27,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "badgecollected",
     "badgerewards",
-    "wiliamkpaz",
+    "zigzagclaw",
+    "pupilobadges",
     "takumirdc",
-    "technoconqueror",
     "gameerking777"
    ],
    "channels": [],
@@ -914,19 +954,19 @@
    "subs_necessarios": 1,
    "tipo_premio": "badge",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "6486fb39-c89d-48bb-9523-61b45b0edc8a": {
    "availability": "open",
-   "canais_na_categoria": 93,
+   "canais_na_categoria": 98,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
-    "buhlele",
-    "escapewithspeakeazy",
-    "azmradio",
-    "packalakatcg",
-    "the_aegis_gaming"
+    "djnextradio",
+    "ibrattvland",
+    "redball_08578",
+    "the_aegis_gaming",
+    "toxelbox_is_goated"
    ],
    "channels": [],
    "descricao": "Go to a participating live channel in the following Categories: Pokémon FireRed/LeafGreen, Pokémon Pokopia, Pokémon UNITE, Pokémon Champions, Pokémon GO, Pokémon Legends: Z-A, Pokémon Scarlet/Violet, ",
@@ -958,20 +998,20 @@
    "subs_necessarios": 0,
    "tipo_premio": "platform",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "691c0a1a-f2c5-4fe1-85a8-09ed60023a04": {
    "availability": "open",
-   "canais_na_categoria": 92,
+   "canais_na_categoria": 100,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "lyric",
     "taxi2g",
     "cbear3",
-    "ree0420",
-    "tv_nutella",
-    "hellonurse"
+    "big_goose7",
+    "jess__0315",
+    "momzombie03"
    ],
    "channels": [],
    "descricao": "Represent ARC Raiders on Twitch by equipping the latest chat badge: Rubber Duck and ARC Logo!",
@@ -1010,20 +1050,20 @@
    "subs_necessarios": 0,
    "tipo_premio": "badge",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "7bbcd8c4-f2db-4e8d-8cf4-e35305772c28": {
    "availability": "open",
-   "canais_na_categoria": 67,
+   "canais_na_categoria": 64,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
-    "mightyteapot",
+    "kunaives",
     "emidotexe",
-    "lavaslug",
-    "nanakai",
+    "emeraldjpg",
     "revenger521",
-    "thedarkfxx"
+    "thedarkfxx",
+    "headfirerf"
    ],
    "channels": [],
    "descricao": "Celebrate gaming’s biggest night with Guild Wars 2 Twitch Drops! Tune in, watch, and earn rewards for your next adventure.   \n\nFrom December 10 at 9 a.m. Pacific Time (UTC-8) to December 13 at 11:59 p",
@@ -1076,20 +1116,20 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "7f1df2a3-08a7-45bb-b601-c5b194998d7e": {
    "availability": "open",
-   "canais_na_categoria": 48,
+   "canais_na_categoria": 42,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "absoluteforcetv",
-    "oldirtybaken",
     "kelwynshade",
-    "trolledg",
-    "razielrrb",
-    "jhona22x"
+    "oldirtybaken",
+    "splintersire77",
+    "xilluzionistx",
+    "trolledg"
    ],
    "channels": [],
    "descricao": "Celebrate the release of the newest 007 First Light update - the You Only Live Once Free DLC - with the new Hoarfrost skin for the Service Pistol.",
@@ -1121,7 +1161,7 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "81832932-b560-4727-9fb3-5526f44c3815": {
    "availability": "open",
@@ -1184,19 +1224,19 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "8a24aa2b-477c-4edc-8025-14b65689c67c": {
    "availability": "open",
-   "canais_na_categoria": 81,
+   "canais_na_categoria": 84,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "iiizwerg",
     "jenntacles",
     "immattactual",
-    "balllaz",
     "sofaxe_",
+    "playertatico",
     "manicdynamogaming"
    ],
    "channels": [],
@@ -1271,7 +1311,7 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "8b2b4162-b57c-4f53-a3d4-6797dc0a378a": {
    "availability": "open",
@@ -1282,9 +1322,9 @@
     "badgemonster",
     "bravixgaming",
     "bibbidibobiboo",
-    "seraphynna",
-    "initiativeleague",
-    "kagetoravt"
+    "kenshinasakura",
+    "princess__squish",
+    "nakedrollrats"
    ],
    "channels": [],
    "descricao": "Subscribe or gift a sub to a Dungeons & Dragons creator during the launch of D&D Dungeon Masters: Heroes of Baldur’s Gate to earn the D&D Mimic chat badge!",
@@ -1316,20 +1356,20 @@
    "subs_necessarios": 1,
    "tipo_premio": "badge",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "8ceeb94f-d511-47b5-a62b-4ba3446f19ab": {
    "availability": "open",
-   "canais_na_categoria": 96,
+   "canais_na_categoria": 94,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
-    "zackrawrr",
     "fubgun",
     "moonmoon",
-    "sloot",
-    "impeachii",
-    "nyanghyunzzang"
+    "quin69",
+    "le_harmony",
+    "aaronactionrpg",
+    "smashley"
    ],
    "channels": [],
    "descricao": "Celebrate the Full Release of Path of Exile 2 with us! Watch and Subscribe to your favourite creators to earn the Caged Hatching Back Attachment and Corruption Harvester Pet.",
@@ -1368,18 +1408,18 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "8fe0896b-8dde-4fc6-a32d-721a0df4c17c": {
    "availability": "open",
-   "canais_na_categoria": 93,
+   "canais_na_categoria": 91,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "miffoo",
-    "eutaylorindo",
     "badgetracker",
-    "donwonc1307"
+    "eutaylorindo",
+    "littlerosado"
    ],
    "channels": [],
    "descricao": "Starting Friday 11th December and running until Wednesday 30th December, Sea of Thieves is partnering with Twitch for Support A Streamer!  \n\nViewers who purchase or gift two qualifying subscriptions w",
@@ -1418,20 +1458,20 @@
    "subs_necessarios": 2,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "9bf36109-df42-4cb5-99fe-966e88f3830d": {
    "availability": "open",
-   "canais_na_categoria": 61,
+   "canais_na_categoria": 60,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "froggyphd",
     "leyzargamingviews",
     "peonyplayinpossum",
-    "mgs4dotcom",
     "lim_jahey_29",
-    "purpleturtle294"
+    "purpleturtle294",
+    "ronickttv"
    ],
    "channels": [],
    "descricao": "Celebrate the release of Astartes II with three unique cosmetics honouring the iconic Retributors Chapters. These items may be unlocked for free through Twitch Drops until January 4:\n\n- Watch 30min of",
@@ -1477,20 +1517,20 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "a77f69ca-70f9-4ab0-952f-168ea60cb68e": {
    "availability": "open",
-   "canais_na_categoria": 35,
+   "canais_na_categoria": 34,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "ornerybiscuitty",
     "dragoncrimm",
     "skonu",
-    "hueylewisandthenews",
-    "xah_rith1978",
-    "lightbright0911"
+    "alastoraltruist29",
+    "xiaowu0109",
+    "hueylewisandthenews"
    ],
    "channels": [],
    "descricao": "Don't just fight the Colossus. Be the Colossus🔥 The First Descendant's PvEvP battle \"Colosseum-A\" is live now! Tune in to our Twitch livestreams and earn exclusive Drops while you watch. Don't miss ou",
@@ -1557,7 +1597,7 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "aa0cdaaf-1d8e-485d-b29b-4b4d503adac3": {
    "availability": "open",
@@ -1667,11 +1707,11 @@
    "canais_permitidos": 0,
    "canais_vistos": [
     "drops_online",
-    "dopey5007",
     "navarrostreammusic",
-    "ingamejosh",
-    "noticethez",
-    "zyllagaming"
+    "descontrolados",
+    "zyllagaming",
+    "iamblackout1h",
+    "th3badboy24"
    ],
    "channels": [],
    "descricao": "Y3S3",
@@ -1724,19 +1764,19 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "bd41149a-6005-4aeb-9f25-2026234a0493": {
    "availability": "open",
-   "canais_na_categoria": 83,
+   "canais_na_categoria": 78,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "oilrats",
     "myko",
     "junin",
-    "pastorr5",
     "toddynho",
+    "pastorr5",
     "ixlongo"
    ],
    "channels": [],
@@ -1769,18 +1809,18 @@
    "subs_necessarios": 1,
    "tipo_premio": "badge",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "ca4a8326-ec39-4203-a12d-aeb84b9fa6ff": {
    "availability": "open",
-   "canais_na_categoria": 23,
+   "canais_na_categoria": 22,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
+    "minty_",
     "qtkedi",
     "twistdttv",
-    "dreadw",
-    "zdakolol",
+    "anna1notima",
     "cipherni",
     "bladestinger"
    ],
@@ -1814,7 +1854,7 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "d0fca13c-f7cb-4256-9679-29cfa858411c": {
    "availability": "open",
@@ -1822,10 +1862,10 @@
    "canais_perguntados": 4,
    "canais_permitidos": 0,
    "canais_vistos": [
-    "anne_dyari",
     "dropscopetv",
+    "pkmn_professoroak",
     "lovelyti7",
-    "pkmn_professoroak"
+    "noodlenightmares"
    ],
    "channels": [],
    "descricao": "Important: Connect your Twitch account to your Blue Protocol: Star Resonance game account via the Drops connection page BEFORE claiming your Drops rewards.",
@@ -1899,19 +1939,19 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "d29dc79b-5b55-4ed3-8b55-da1606c5aa98": {
    "availability": "open",
-   "canais_na_categoria": 60,
+   "canais_na_categoria": 57,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "cozygamingcave_",
     "feistystreams",
-    "itssmarties",
-    "gr0gggy",
-    "bambberry",
+    "bongchue",
+    "thetoastycouch",
+    "mokonalyaplays",
     "xgold_rose"
    ],
    "channels": [],
@@ -1993,7 +2033,7 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "dd930dcd-2a02-4d19-aef9-b94a4c297dd4": {
    "availability": "open",
@@ -2004,9 +2044,9 @@
     "spookyyluna",
     "eliramidnight",
     "b_khaos",
-    "nosviratu_emperor",
-    "takekacwb",
-    "rubynoel87"
+    "broml3yb",
+    "nomad_gaming_ttv",
+    "ggsh720"
    ],
    "channels": [],
    "descricao": "Earn the Jagged Impaler 2H polearm by watching Diablo IV content for 2 Hours!",
@@ -2038,20 +2078,20 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   },
   "eea83e12-6255-4b41-8aba-87982834200d": {
    "availability": "open",
-   "canais_na_categoria": 99,
+   "canais_na_categoria": 97,
    "canais_perguntados": 6,
    "canais_permitidos": 0,
    "canais_vistos": [
     "dmf_kyochan",
     "chachayourvmom",
-    "mrscoffee",
-    "brunao1",
-    "netoleveluptv",
-    "wolf_de_luna"
+    "moosebrother",
+    "mrzninoinkzlayer",
+    "yuushasama23",
+    "brutalsave"
    ],
    "channels": [],
    "descricao": "Aniimo is a free-to-play creature-catching open-world RPG. For our Season 2, Twitch fans can gain exclusive in-game rewards to help them explore the open world of Aniimo. See you in Idyll!",
@@ -2111,8 +2151,8 @@
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": true,
-   "visto_em": "2026-12-13T02:54:05Z"
+   "visto_em": "2026-12-13T03:11:56Z"
   }
  },
- "updated_at": "2026-12-13T02:54:05Z"
+ "updated_at": "2026-12-13T03:11:56Z"
 }
