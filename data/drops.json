@@ -1,8 +1,8 @@
 {
- "updated_at": "2027-01-02T15:21:49Z",
+ "updated_at": "2027-01-02T15:37:50Z",
  "ok": true,
  "source": "twitch-gql",
- "source_updated": "2027-01-02T15:21:49Z",
+ "source_updated": "2027-01-02T15:37:50Z",
  "counts": {
   "total": 24,
   "upcoming": 0,
@@ -10,15 +10,15 @@
   "game_drops": 21,
   "platform": 3,
   "badges": 1,
-  "fechadas_descartadas": 32,
+  "fechadas_descartadas": 38,
   "so_canais_escolhidos": 0,
-  "badges_de_canal": 32,
+  "badges_de_canal": 38,
   "so_sub": 0,
   "sem_permissao_info": 0,
-  "fora_da_lista": 47,
+  "fora_da_lista": 52,
   "categorias_olhadas": 134,
-  "categorias_com_drop": 75,
-  "canais_perguntados": 340,
+  "categorias_com_drop": 76,
+  "canais_perguntados": 345,
   "vistas_agora": 24,
   "lembradas": 0
  },
@@ -73,14 +73,14 @@
     "knebel_de",
     "saltemike",
     "arkvenger_tv",
-    "movah_tv",
-    "radiooretani",
-    "zeradun"
+    "plsu_slex",
+    "themarloncortez",
+    "rubindragoneyes"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 95,
+   "canais_na_categoria": 100,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "7f1df2a3-08a7-45bb-b601-c5b194998d7e",
@@ -118,14 +118,14 @@
     "absoluteforcetv",
     "cryinbranston",
     "foxynickeis",
-    "amona3d",
-    "aakanas",
-    "nosnatas"
+    "driverdm",
+    "el_profe_tk",
+    "mikail335i"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 50,
+   "canais_na_categoria": 61,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "a00d75a9-e29b-48bc-8bd1-c95c9a819fc3",
@@ -184,14 +184,14 @@
     "pappieric",
     "milavelle",
     "celllie",
-    "kompath",
+    "novabblazin",
     "schnummel42",
-    "novabblazin"
+    "ashactv"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 23,
+   "canais_na_categoria": 22,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "16e64cd2-9105-4702-9731-adedf7b2d418",
@@ -236,14 +236,14 @@
     "princess_bstar",
     "mossyfawn_",
     "theenadragon",
-    "chapterestella",
-    "fawnitsu",
+    "yaa_mitsuki",
+    "ginarrbrik1",
     "marrnoji"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 8,
+   "canais_na_categoria": 10,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "466d2ef6-d90d-4831-a997-84d0e1ff8945",
@@ -306,17 +306,17 @@
    "descricao": "Silver Palace Version 1.0 Twitch Drops event",
    "src": "twitch-gql",
    "canais_vistos": [
-    "galegloria",
     "zacko87",
+    "asamitsukimi",
     "arceykayzee",
-    "raterutv",
-    "accode_su",
-    "haruirohiiro"
+    "haruirohiiro",
+    "eranelgamer",
+    "mr_screwston"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 95,
+   "canais_na_categoria": 100,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "9bf36109-df42-4cb5-99fe-966e88f3830d",
@@ -366,16 +366,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "domovoi888",
-    "annyaslow",
+    "bftgaming4u",
     "rise_x07",
-    "alina_the_local_demon",
-    "killmarine96",
-    "saaf228"
+    "beckchong",
+    "aleox221",
+    "mattywitaphatty"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 63,
+   "canais_na_categoria": 58,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "b46bee93-d30a-459c-b004-a8a7f44a93cd",
@@ -441,7 +441,7 @@
    "canais_perguntados": 6,
    "canais_na_categoria": 10,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "37b3b49a-03ff-4ead-8b9f-d3f71e01fac6",
@@ -491,15 +491,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "furistv",
-    "starlittlefps",
     "saskiattv",
+    "starlittlefps",
+    "echoself",
     "treecrew27",
-    "perikidani_lil"
+    "kittyunsung"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 93,
+   "canais_na_categoria": 97,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "15182309-234b-4f78-9b33-de542aa2f8e1",
@@ -575,7 +576,7 @@
    "canais_perguntados": 2,
    "canais_na_categoria": 2,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "d7c9695d-cf0b-40eb-9336-8ee72fe38e7e",
@@ -639,15 +640,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "chiaki_12",
-    "aaaqaaaaaaaaaaaa",
     "impostim_coa",
-    "thl0ko",
-    "jspss91313"
+    "aaaqaaaaaaaaaaaa",
+    "jspss91313",
+    "chibisss33",
+    "thl0ko"
    ],
-   "canais_perguntados": 5,
-   "canais_na_categoria": 5,
+   "canais_perguntados": 6,
+   "canais_na_categoria": 6,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "56a88752-5893-48df-aae1-e3ae685e62fe",
@@ -720,14 +722,14 @@
     "streamerhouse",
     "anjelica_asa",
     "bass",
-    "cc_content",
-    "legionario_97",
-    "rafale_0275"
+    "itap_kingdavid",
+    "imchriistopher",
+    "legionario_97"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 97,
+   "canais_na_categoria": 98,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "4548857f-462e-45b2-8c85-b696a4aa4916",
@@ -814,14 +816,14 @@
     "weedboysl__",
     "utkatana",
     "brogboi",
-    "pearlgod42066",
-    "jaxisthecoolest_",
+    "lj2quickk",
+    "beutolix",
     "averagepurpleuser"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 46,
+   "canais_na_categoria": 47,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "0d63ec87-deba-407f-b942-98af7c494360",
@@ -893,15 +895,15 @@
    "canais_vistos": [
     "forcedropstv",
     "kart338",
-    "alexape",
+    "benny",
+    "kanekilightwood",
     "villainizm",
-    "eyesofpangea",
-    "rykercoog"
+    "level_3_goblin_tv"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 73,
+   "canais_na_categoria": 77,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "508cb653-09d9-4ef9-b036-a25faf637461",
@@ -967,14 +969,14 @@
     "alexiaraye",
     "iyusuna",
     "toph",
-    "rorymoongaming",
-    "neriadoeva",
-    "cold__mizu"
+    "kurobe_koiwa",
+    "ciitwouille",
+    "itsmcthunder"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 98,
+   "canais_na_categoria": 100,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "abb89506-5a29-4496-9c7d-97f439c91f95",
@@ -1024,16 +1026,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "tosi_chan69",
-    "ruku_duku",
     "urazet",
-    "starvey7",
-    "twitch_toomoon_",
-    "solarthevamp"
+    "zestinie",
+    "stanleyjefferies",
+    "animaks_x",
+    "pvpwar007"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 93,
+   "canais_na_categoria": 97,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "eea83e12-6255-4b41-8aba-87982834200d",
@@ -1098,15 +1100,15 @@
    "canais_vistos": [
     "tinkerleo",
     "dorkusdragon",
-    "ttv_ev1l_extreme",
+    "katleenz",
+    "mrcalcul8tr",
     "itcyberduelist",
-    "omenthebald",
-    "partyypolakk"
+    "omenthebald"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 74,
+   "canais_na_categoria": 73,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "06643630-c2e3-4254-975c-e8982a348519",
@@ -1158,14 +1160,14 @@
     "antonio_0075",
     "faraamttv",
     "clutchmeister",
-    "bigbellyjam",
-    "descent_246",
-    "ser_lamb"
+    "ttvfl0ppy",
+    "ttv_catdad",
+    "damyon1369"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 47,
+   "canais_na_categoria": 50,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "f09dd28f-56ed-47dc-8e49-7a936aacdca3",
@@ -1245,14 +1247,14 @@
     "daewuur",
     "videogameography",
     "scaratjie",
-    "veltrivox",
     "avok____",
+    "veltrivox",
     "megaspark_ttv"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 14,
+   "canais_na_categoria": 15,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "df184672-1da5-4611-8aed-bee2a7cc79f8",
@@ -1317,15 +1319,15 @@
    "canais_vistos": [
     "sayaduck",
     "kylords",
-    "mrturtlez2",
+    "chobod",
+    "saturne_aino",
     "shou17",
-    "cratmang",
-    "isgar_"
+    "cratmang"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 10,
+   "canais_na_categoria": 9,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "b10fce72-df6f-443a-a9c9-a2bcb28651c7",
@@ -1377,14 +1379,14 @@
     "vexaslays",
     "docgotgame",
     "ponieass",
-    "kylorenbefr",
-    "caveman5414",
-    "bladestinger"
+    "the_ghostowl",
+    "n0xyh",
+    "kylorenbefr"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 29,
+   "canais_na_categoria": 30,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "c3d32ee5-4e56-44df-9e5e-979005edebdd",
@@ -1450,14 +1452,14 @@
     "lumiiniere",
     "ririna2510",
     "h4b4kiry",
-    "awayukiaren",
+    "goutin_mm",
     "mmchagama",
     "dropscopetv"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 7,
+   "canais_na_categoria": 6,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "875f690f-5965-43c8-affe-9cb938ca76f7",
@@ -1494,15 +1496,15 @@
    "canais_vistos": [
     "gutitubo",
     "ikoma_dogura",
-    "tachikawabr",
-    "nolifegabbo",
-    "trymacskaktuskoenig",
-    "gezuz67"
+    "bonchan0311",
+    "the_f0x3ip",
+    "rinneroom8",
+    "melou247"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 98,
+   "canais_na_categoria": 99,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "691c0a1a-f2c5-4fe1-85a8-09ed60023a04",
@@ -1547,14 +1549,14 @@
     "taxi2g",
     "lyric",
     "shinyatheninja",
-    "prosto__alena_",
-    "kingceezgaming_",
-    "daruma09star"
+    "dorax_105",
+    "amamiya_noa",
+    "florentcreve"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 96,
+   "canais_na_categoria": 97,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   },
   {
    "id": "129c56c7-cda0-4b34-b5f7-a1757a767f78",
@@ -1591,15 +1593,15 @@
    "canais_vistos": [
     "badgetracking",
     "rivenoxtv",
-    "dropsativados",
-    "badgesalerts",
+    "badgecollectorsxx",
+    "luizaafps_",
     "radarbadge",
     "badgerewards"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 9,
+   "canais_na_categoria": 8,
    "vista_agora": true,
-   "visto_em": "2027-01-02T15:21:49Z"
+   "visto_em": "2027-01-02T15:37:50Z"
   }
  ],
  "badges": [
